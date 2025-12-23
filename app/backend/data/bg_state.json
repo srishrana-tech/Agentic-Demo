@@ -1,0 +1,4926 @@
+{
+  "groups": {
+    "[\"eNodeB_154\",\"A10037\",\"Temperature High\"]": {
+      "sig": [
+        2,
+        1,
+        0
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:07:39.676120+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "alarm_type": "Temperature High",
+      "node": "eNodeB_154",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_239\",\"A10050\",\"License Expiry\"]": {
+      "sig": [
+        2,
+        1,
+        1741507379
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:07:39.720537+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "alarm_type": "License Expiry",
+      "node": "eNodeB_239",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_310\",\"A10067\",\"Cell Down\"]": {
+      "sig": [
+        2,
+        1,
+        1736391659
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:07:39.766607+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "alarm_type": "Cell Down",
+      "node": "eNodeB_310",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_247\",\"SIM20033\",\"License Expiry\"]": {
+      "sig": [
+        2,
+        1,
+        1752140041
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:07:39.875090+00:00",
+      "regions": [
+        "South"
+      ],
+      "alarm_type": "License Expiry",
+      "node": "eNodeB_247",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_306\",\"SIM20061\",\"Power Failure\"]": {
+      "sig": [
+        3,
+        1,
+        1752146765
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:07:40.090077+00:00",
+      "regions": [
+        "West"
+      ],
+      "alarm_type": "Power Failure",
+      "node": "eNodeB_306",
+      "correlation_id": "",
+      "snow_id": "d503641447e03a90b48cbd1c016d43f6_SIM20061",
+      "posted_sig": [
+        3,
+        1,
+        1752146765
+      ],
+      "last_post_ts": "2025-10-08T10:44:01.397411+00:00"
+    },
+    "[\"eNodeB_422\",\"SIM20067\",\"Cell Down\"]": {
+      "sig": [
+        2,
+        1,
+        1752148206
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:07:40.156020+00:00",
+      "regions": [
+        "South"
+      ],
+      "alarm_type": "Cell Down",
+      "node": "eNodeB_422",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_360\",\"SIM20078\",\"Power Failure\"]": {
+      "sig": [
+        0,
+        1,
+        1752150847
+      ],
+      "severity": "warning",
+      "last_seen": "2025-10-08T12:07:40.427671+00:00",
+      "regions": [
+        "South"
+      ],
+      "alarm_type": "Power Failure",
+      "node": "eNodeB_360",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_104\",\"SIM20081\",\"Temperature High\"]": {
+      "sig": [
+        1,
+        1,
+        1752151568
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:07:40.541193+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "alarm_type": "Temperature High",
+      "node": "eNodeB_104",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_357\",\"SIM20083\",\"Link Down\"]": {
+      "sig": [
+        2,
+        1,
+        1752152048
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:07:40.606354+00:00",
+      "regions": [
+        "South"
+      ],
+      "alarm_type": "Link Down",
+      "node": "eNodeB_357",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_468\",\"SIM20090\",\"Temperature High\"]": {
+      "sig": [
+        1,
+        1,
+        1752153729
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:07:40.671906+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "alarm_type": "Temperature High",
+      "node": "eNodeB_468",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_175\",\"SIM20096\",\"Cell Down\"]": {
+      "sig": [
+        2,
+        1,
+        1752155170
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:07:40.738608+00:00",
+      "regions": [
+        "West"
+      ],
+      "alarm_type": "Cell Down",
+      "node": "eNodeB_175",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_272\",\"SIM20098\",\"License Expiry\"]": {
+      "sig": [
+        0,
+        1,
+        1752155650
+      ],
+      "severity": "warning",
+      "last_seen": "2025-10-08T12:07:40.800800+00:00",
+      "regions": [
+        "South"
+      ],
+      "alarm_type": "License Expiry",
+      "node": "eNodeB_272",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_358\",\"SIM20103\",\"Power Failure\"]": {
+      "sig": [
+        1,
+        1,
+        1752156851
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:07:40.995651+00:00",
+      "regions": [
+        "West"
+      ],
+      "alarm_type": "Power Failure",
+      "node": "eNodeB_358",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_304\",\"SIM20111\",\"License Expiry\"]": {
+      "sig": [
+        3,
+        1,
+        1752158772
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:07:41.157143+00:00",
+      "regions": [
+        "West"
+      ],
+      "alarm_type": "License Expiry",
+      "node": "eNodeB_304",
+      "correlation_id": "",
+      "snow_id": "7d03e81447e03a90b48cbd1c016d43df_SIM20111",
+      "posted_sig": [
+        3,
+        1,
+        1752158772
+      ],
+      "last_post_ts": "2025-10-08T10:44:03.411638+00:00"
+    },
+    "[\"eNodeB_430\",\"SIM20117\",\"Cell Down\"]": {
+      "sig": [
+        1,
+        1,
+        1752160213
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:07:41.287073+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "alarm_type": "Cell Down",
+      "node": "eNodeB_430",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_341\",\"SIM20122\",\"License Expiry\"]": {
+      "sig": [
+        2,
+        1,
+        1752161413
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:07:41.568698+00:00",
+      "regions": [
+        "South"
+      ],
+      "alarm_type": "License Expiry",
+      "node": "eNodeB_341",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_163\",\"SIM20123\",\"Link Down\"]": {
+      "sig": [
+        2,
+        1,
+        1752161654
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:07:41.644218+00:00",
+      "regions": [
+        "South"
+      ],
+      "alarm_type": "Link Down",
+      "node": "eNodeB_163",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_335\",\"SIM20124\",\"Power Failure\"]": {
+      "sig": [
+        1,
+        1,
+        1752161894
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:07:41.741852+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "alarm_type": "Power Failure",
+      "node": "eNodeB_335",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_125\",\"SIM20128\",\"Temperature High\"]": {
+      "sig": [
+        2,
+        1,
+        1752162854
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:07:41.838122+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "alarm_type": "Temperature High",
+      "node": "eNodeB_125",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_450\",\"SIM20131\",\"Link Down\"]": {
+      "sig": [
+        2,
+        1,
+        1752163575
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:07:42.054672+00:00",
+      "regions": [
+        "West"
+      ],
+      "alarm_type": "Link Down",
+      "node": "eNodeB_450",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_256\",\"SIM20132\",\"Temperature High\"]": {
+      "sig": [
+        2,
+        1,
+        1752163815
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:07:42.125713+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "alarm_type": "Temperature High",
+      "node": "eNodeB_256",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_242\",\"SIM20133\",\"Cell Down\"]": {
+      "sig": [
+        1,
+        1,
+        1752164055
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:07:42.192663+00:00",
+      "regions": [
+        "West"
+      ],
+      "alarm_type": "Cell Down",
+      "node": "eNodeB_242",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_487\",\"SIM20135\",\"License Expiry\"]": {
+      "sig": [
+        0,
+        1,
+        1752164535
+      ],
+      "severity": "warning",
+      "last_seen": "2025-10-08T12:07:42.335114+00:00",
+      "regions": [
+        "West"
+      ],
+      "alarm_type": "License Expiry",
+      "node": "eNodeB_487",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_445\",\"SIM20137\",\"License Expiry\"]": {
+      "sig": [
+        2,
+        1,
+        1752165016
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:07:42.377767+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "alarm_type": "License Expiry",
+      "node": "eNodeB_445",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_475\",\"SIM20138\",\"Cell Down\"]": {
+      "sig": [
+        3,
+        1,
+        1754806855
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:07:42.449447+00:00",
+      "regions": [
+        "South"
+      ],
+      "alarm_type": "Cell Down",
+      "node": "eNodeB_475",
+      "correlation_id": "",
+      "snow_id": "1603a418fbe076904a08f16d05efdcab_SIM20138",
+      "posted_sig": [
+        3,
+        1,
+        1754806855
+      ],
+      "last_post_ts": "2025-10-08T10:44:06.259954+00:00"
+    },
+    "[\"eNodeB_495\",\"SIM20139\",\"Power Failure\"]": {
+      "sig": [
+        3,
+        1,
+        1754806955
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:07:42.514936+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "alarm_type": "Power Failure",
+      "node": "eNodeB_495",
+      "correlation_id": "",
+      "snow_id": "ea036418fbe076904a08f16d05efdcab_SIM20139",
+      "posted_sig": [
+        3,
+        1,
+        1754806955
+      ],
+      "last_post_ts": "2025-10-08T10:44:06.720271+00:00"
+    },
+    "[\"eNodeB_473\",\"SIM20003\",\"Power Failure\"]": {
+      "sig": [
+        0,
+        1,
+        0
+      ],
+      "severity": "warning",
+      "last_seen": "2025-10-08T12:07:39.811974+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "alarm_type": "Power Failure",
+      "node": "eNodeB_473",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_115\",\"SIM20034\",\"Power Failure\"]": {
+      "sig": [
+        2,
+        1,
+        1752140281
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:07:39.938945+00:00",
+      "regions": [
+        "South"
+      ],
+      "alarm_type": "Power Failure",
+      "node": "eNodeB_115",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_326\",\"SIM20048\",\"Link Down\"]": {
+      "sig": [
+        3,
+        1,
+        1752143643
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:07:40.008962+00:00",
+      "regions": [
+        "South"
+      ],
+      "alarm_type": "Link Down",
+      "node": "eNodeB_326",
+      "correlation_id": "",
+      "snow_id": "5adfe89cfb6476904a08f16d05efdcda_SIM20048",
+      "posted_sig": [
+        3,
+        1,
+        1752143643
+      ],
+      "last_post_ts": "2025-10-08T11:40:04.495466+00:00"
+    },
+    "[\"eNodeB_215\",\"SIM20071\",\"Power Failure\"]": {
+      "sig": [
+        2,
+        1,
+        1752149166
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:07:40.224317+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "alarm_type": "Power Failure",
+      "node": "eNodeB_215",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_338\",\"SIM20076\",\"Power Failure\"]": {
+      "sig": [
+        0,
+        1,
+        1752150367
+      ],
+      "severity": "warning",
+      "last_seen": "2025-10-08T12:07:40.361774+00:00",
+      "regions": [
+        "West"
+      ],
+      "alarm_type": "Power Failure",
+      "node": "eNodeB_338",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_223\",\"SIM20080\",\"Temperature High\"]": {
+      "sig": [
+        3,
+        1,
+        1752151328
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:07:40.496102+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "alarm_type": "Temperature High",
+      "node": "eNodeB_223",
+      "correlation_id": "",
+      "snow_id": "a2df245c47643a90b48cbd1c016d4370_SIM20080",
+      "posted_sig": [
+        3,
+        1,
+        1752151328
+      ],
+      "last_post_ts": "2025-10-08T11:40:05.415978+00:00"
+    },
+    "[\"eNodeB_338\",\"SIM20101\",\"Power Failure\"]": {
+      "sig": [
+        0,
+        1,
+        1752156370
+      ],
+      "severity": "warning",
+      "last_seen": "2025-10-08T12:07:40.865634+00:00",
+      "regions": [
+        "West"
+      ],
+      "alarm_type": "Power Failure",
+      "node": "eNodeB_338",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_162\",\"SIM20102\",\"Temperature High\"]": {
+      "sig": [
+        1,
+        1,
+        1752156611
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:07:40.928710+00:00",
+      "regions": [
+        "South"
+      ],
+      "alarm_type": "Temperature High",
+      "node": "eNodeB_162",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_267\",\"SIM20109\",\"License Expiry\"]": {
+      "sig": [
+        1,
+        1,
+        1752158292
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:07:41.072897+00:00",
+      "regions": [
+        "West"
+      ],
+      "alarm_type": "License Expiry",
+      "node": "eNodeB_267",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_393\",\"SIM20114\",\"Temperature High\"]": {
+      "sig": [
+        3,
+        1,
+        1752159492
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:07:41.214227+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "alarm_type": "Temperature High",
+      "node": "eNodeB_393",
+      "correlation_id": "",
+      "snow_id": "36dfe85c47643a90b48cbd1c016d437a_SIM20114",
+      "posted_sig": [
+        3,
+        1,
+        1752159492
+      ],
+      "last_post_ts": "2025-10-08T11:40:06.704810+00:00"
+    },
+    "[\"eNodeB_196\",\"SIM20118\",\"Power Failure\"]": {
+      "sig": [
+        1,
+        1,
+        1752160453
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:07:41.352197+00:00",
+      "regions": [
+        "West"
+      ],
+      "alarm_type": "Power Failure",
+      "node": "eNodeB_196",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_208\",\"SIM20119\",\"Power Failure\"]": {
+      "sig": [
+        0,
+        1,
+        1752160693
+      ],
+      "severity": "warning",
+      "last_seen": "2025-10-08T12:07:41.423804+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "alarm_type": "Power Failure",
+      "node": "eNodeB_208",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_162\",\"SIM20120\",\"Temperature High\"]": {
+      "sig": [
+        1,
+        1,
+        1752160933
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:07:41.498696+00:00",
+      "regions": [
+        "South"
+      ],
+      "alarm_type": "Temperature High",
+      "node": "eNodeB_162",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_111\",\"SIM20130\",\"License Expiry\"]": {
+      "sig": [
+        1,
+        1,
+        1752163335
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:07:41.979325+00:00",
+      "regions": [
+        "West"
+      ],
+      "alarm_type": "License Expiry",
+      "node": "eNodeB_111",
+      "correlation_id": "",
+      "snow_id": "",
+      "posted_sig": [],
+      "last_post_ts": null
+    },
+    "[\"eNodeB_259\",\"SIM20134\",\"Temperature High\"]": {
+      "sig": [
+        3,
+        1,
+        1752164295
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:07:42.268595+00:00",
+      "regions": [
+        "West"
+      ],
+      "alarm_type": "Temperature High",
+      "node": "eNodeB_259",
+      "correlation_id": "",
+      "snow_id": "53dfa8dcfb6476904a08f16d05efdce4_SIM20134",
+      "posted_sig": [
+        3,
+        1,
+        1752164295
+      ],
+      "last_post_ts": "2025-10-08T11:40:08.429775+00:00"
+    },
+    "[\"eNodeB_488\",\"SIM20141\",\"Fan Failure\"]": {
+      "sig": [
+        3,
+        1,
+        1754807565
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:07:42.655608+00:00",
+      "regions": [
+        "South"
+      ],
+      "alarm_type": "Fan Failure",
+      "node": "eNodeB_488",
+      "correlation_id": "",
+      "snow_id": "a7dfa8dcfb6476904a08f16d05efdcd0_SIM20141",
+      "posted_sig": [
+        3,
+        1,
+        1754807565
+      ],
+      "last_post_ts": "2025-10-08T11:40:09.947372+00:00"
+    },
+    "[\"eNodeB_473\",\"SIM20142\",\"Cell Down\"]": {
+      "sig": [
+        3,
+        1,
+        1754807727
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:07:42.716068+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "alarm_type": "Cell Down",
+      "node": "eNodeB_473",
+      "correlation_id": "",
+      "snow_id": "b7df2c5c47643a90b48cbd1c016d4397_SIM20142",
+      "posted_sig": [
+        3,
+        1,
+        1754807727
+      ],
+      "last_post_ts": "2025-10-08T11:40:10.583385+00:00"
+    },
+    "[\"eNodeB_453\",\"SIM20143\",\"Cell Down\"]": {
+      "sig": [
+        3,
+        1,
+        1754808824
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:07:42.782008+00:00",
+      "regions": [
+        "West"
+      ],
+      "alarm_type": "Cell Down",
+      "node": "eNodeB_453",
+      "correlation_id": "",
+      "snow_id": "b7df6c5c47643a90b48cbd1c016d4304_SIM20143",
+      "posted_sig": [
+        3,
+        1,
+        1754808824
+      ],
+      "last_post_ts": "2025-10-08T11:40:11.327372+00:00"
+    },
+    "[\"eNodeB_436\",\"SIM20144\",\"Cell Down\"]": {
+      "sig": [
+        3,
+        1,
+        1754809609
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:07:42.851368+00:00",
+      "regions": [
+        "West"
+      ],
+      "alarm_type": "Cell Down",
+      "node": "eNodeB_436",
+      "correlation_id": "",
+      "snow_id": "88efe8dcfb6476904a08f16d05efdc0f_SIM20144",
+      "posted_sig": [
+        3,
+        1,
+        1754809609
+      ],
+      "last_post_ts": "2025-10-08T11:40:11.958278+00:00"
+    },
+    "[\"eNodeB_494\",\"SIM20140\",\"Cell Down\"]": {
+      "sig": [
+        3,
+        1,
+        1754807072
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:07:42.583911+00:00",
+      "regions": [
+        "West"
+      ],
+      "alarm_type": "Cell Down",
+      "node": "eNodeB_494",
+      "correlation_id": "",
+      "snow_id": "d274381847a43a90b48cbd1c016d435e_SIM20140",
+      "posted_sig": [
+        3,
+        1,
+        1754807072
+      ],
+      "last_post_ts": "2025-10-08T12:00:16.938868+00:00"
+    },
+    "[\"eNodeB_119\",\"SIM20145\",\"Latency Breached\"]": {
+      "sig": [
+        3,
+        1,
+        1754826002
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:07:42.898132+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "alarm_type": "Latency Breached",
+      "node": "eNodeB_119",
+      "correlation_id": "",
+      "snow_id": "a674b0d847a43a90b48cbd1c016d43e7_SIM20145",
+      "posted_sig": [
+        3,
+        1,
+        1754826002
+      ],
+      "last_post_ts": "2025-10-08T12:00:17.678047+00:00"
+    },
+    "[\"eNodeB_124\",\"SIM20146\",\"Latency Breached\"]": {
+      "sig": [
+        3,
+        1,
+        1754827211
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:07:43.451544+00:00",
+      "regions": [
+        "South"
+      ],
+      "alarm_type": "Latency Breached",
+      "node": "eNodeB_124",
+      "correlation_id": "",
+      "snow_id": "df263c14fbe476904a08f16d05efdc42_SIM20146",
+      "posted_sig": [
+        3,
+        1,
+        1754827211
+      ],
+      "last_post_ts": "2025-10-08T12:07:43.451548+00:00"
+    }
+  },
+  "perf": {
+    "[\"perf\",\"eNodeB_475\"]": {
+      "sig": [
+        4,
+        "major",
+        [
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        4,
+        "major",
+        [
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:10.977142+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_475",
+      "site_id": "Site_42"
+    },
+    "[\"perf\",\"eNodeB_293\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "throughput_below_target"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "throughput_below_target"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:11.047627+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_293",
+      "site_id": "Site_79"
+    },
+    "[\"perf\",\"eNodeB_137\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "prb_utilization_high"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "prb_utilization_high"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:11.132966+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_137",
+      "site_id": "Site_68"
+    },
+    "[\"perf\",\"eNodeB_472\"]": {
+      "sig": [
+        7,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        7,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:11.212320+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_472",
+      "site_id": "Site_47"
+    },
+    "[\"perf\",\"eNodeB_304\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:11.282379+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_304",
+      "site_id": "Site_16"
+    },
+    "[\"perf\",\"eNodeB_250\"]": {
+      "sig": [
+        3,
+        "minor",
+        [
+          "call_drop_high"
+        ]
+      ],
+      "notified_sig": [
+        3,
+        "minor",
+        [
+          "call_drop_high"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:11.333677+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_250",
+      "site_id": "Site_63"
+    },
+    "[\"perf\",\"eNodeB_177\"]": {
+      "sig": [
+        4,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "notified_sig": [
+        4,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:11.407561+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_177",
+      "site_id": "Site_44"
+    },
+    "[\"perf\",\"eNodeB_152\"]": {
+      "sig": [
+        4,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "notified_sig": [
+        4,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:11.481630+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_152",
+      "site_id": "Site_1"
+    },
+    "[\"perf\",\"eNodeB_457\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:11.547482+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_457",
+      "site_id": "Site_60"
+    },
+    "[\"perf\",\"eNodeB_162\"]": {
+      "sig": [
+        2,
+        "minor",
+        [
+          "call_drop_above_target"
+        ]
+      ],
+      "notified_sig": [
+        2,
+        "minor",
+        [
+          "call_drop_above_target"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:11.611766+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_162",
+      "site_id": "Site_39"
+    },
+    "[\"perf\",\"eNodeB_392\"]": {
+      "sig": [
+        6,
+        "major",
+        [
+          "call_drop_above_target",
+          "handover_success_low",
+          "throughput_below_target"
+        ]
+      ],
+      "notified_sig": [
+        6,
+        "major",
+        [
+          "call_drop_above_target",
+          "handover_success_low",
+          "throughput_below_target"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:11.676115+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_392",
+      "site_id": "Site_52"
+    },
+    "[\"perf\",\"eNodeB_290\"]": {
+      "sig": [
+        4,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "notified_sig": [
+        4,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:11.738062+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_290",
+      "site_id": "Site_52"
+    },
+    "[\"perf\",\"eNodeB_122\"]": {
+      "sig": [
+        6,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        6,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:11.828538+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_122",
+      "site_id": "Site_91"
+    },
+    "[\"perf\",\"eNodeB_146\"]": {
+      "sig": [
+        2,
+        "minor",
+        [
+          "call_drop_above_target"
+        ]
+      ],
+      "notified_sig": [
+        2,
+        "minor",
+        [
+          "call_drop_above_target"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:11.892940+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_146",
+      "site_id": "Site_81"
+    },
+    "[\"perf\",\"eNodeB_111\"]": {
+      "sig": [
+        3,
+        "minor",
+        [
+          "call_drop_high"
+        ]
+      ],
+      "notified_sig": [
+        3,
+        "minor",
+        [
+          "call_drop_high"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:11.960733+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_111",
+      "site_id": "Site_31"
+    },
+    "[\"perf\",\"eNodeB_376\"]": {
+      "sig": [
+        7,
+        "critical",
+        [
+          "call_drop_above_target",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        7,
+        "critical",
+        [
+          "call_drop_above_target",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:12.034176+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_376",
+      "site_id": "Site_91"
+    },
+    "[\"perf\",\"eNodeB_278\"]": {
+      "sig": [
+        2,
+        "minor",
+        [
+          "throughput_below_target"
+        ]
+      ],
+      "notified_sig": [
+        2,
+        "minor",
+        [
+          "throughput_below_target"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:12.119801+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_278",
+      "site_id": "Site_63"
+    },
+    "[\"perf\",\"eNodeB_302\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:12.217232+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_302",
+      "site_id": "Site_59"
+    },
+    "[\"perf\",\"eNodeB_361\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:12.314139+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_361",
+      "site_id": "Site_87"
+    },
+    "[\"perf\",\"eNodeB_323\"]": {
+      "sig": [
+        6,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        6,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:12.390359+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_323",
+      "site_id": "Site_64"
+    },
+    "[\"perf\",\"eNodeB_127\"]": {
+      "sig": [
+        8,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        8,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:12.452269+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_127",
+      "site_id": "Site_49"
+    },
+    "[\"perf\",\"eNodeB_456\"]": {
+      "sig": [
+        3,
+        "minor",
+        [
+          "handover_success_low",
+          "throughput_below_target"
+        ]
+      ],
+      "notified_sig": [
+        3,
+        "minor",
+        [
+          "handover_success_low",
+          "throughput_below_target"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:12.519378+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_456",
+      "site_id": "Site_65"
+    },
+    "[\"perf\",\"eNodeB_454\"]": {
+      "sig": [
+        2,
+        "minor",
+        [
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        2,
+        "minor",
+        [
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:12.583656+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_454",
+      "site_id": "Site_91"
+    },
+    "[\"perf\",\"eNodeB_142\"]": {
+      "sig": [
+        6,
+        "major",
+        [
+          "call_drop_above_target",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        6,
+        "major",
+        [
+          "call_drop_above_target",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:12.628719+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_142",
+      "site_id": "Site_15"
+    },
+    "[\"perf\",\"eNodeB_125\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:12.699766+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_125",
+      "site_id": "Site_7"
+    },
+    "[\"perf\",\"eNodeB_254\"]": {
+      "sig": [
+        2,
+        "minor",
+        [
+          "handover_success_low"
+        ]
+      ],
+      "notified_sig": [
+        2,
+        "minor",
+        [
+          "handover_success_low"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:12.766124+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_254",
+      "site_id": "Site_78"
+    },
+    "[\"perf\",\"eNodeB_311\"]": {
+      "sig": [
+        4,
+        "major",
+        [
+          "call_drop_above_target",
+          "throughput_below_target"
+        ]
+      ],
+      "notified_sig": [
+        4,
+        "major",
+        [
+          "call_drop_above_target",
+          "throughput_below_target"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:12.859765+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_311",
+      "site_id": "Site_45"
+    },
+    "[\"perf\",\"eNodeB_155\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "rrc_success_low",
+          "throughput_below_target"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "rrc_success_low",
+          "throughput_below_target"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:12.931375+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_155",
+      "site_id": "Site_12"
+    },
+    "[\"perf\",\"eNodeB_272\"]": {
+      "sig": [
+        4,
+        "major",
+        [
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        4,
+        "major",
+        [
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:13.011400+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_272",
+      "site_id": "Site_34"
+    },
+    "[\"perf\",\"eNodeB_349\"]": {
+      "sig": [
+        7,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "throughput_below_target"
+        ]
+      ],
+      "notified_sig": [
+        7,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "throughput_below_target"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:13.058669+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_349",
+      "site_id": "Site_47"
+    },
+    "[\"perf\",\"eNodeB_440\"]": {
+      "sig": [
+        3,
+        "minor",
+        [
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        3,
+        "minor",
+        [
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:13.126115+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_440",
+      "site_id": "Site_62"
+    },
+    "[\"perf\",\"eNodeB_466\"]": {
+      "sig": [
+        8,
+        "critical",
+        [
+          "call_drop_above_target",
+          "handover_success_low",
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        8,
+        "critical",
+        [
+          "call_drop_above_target",
+          "handover_success_low",
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:13.170924+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_466",
+      "site_id": "Site_12"
+    },
+    "[\"perf\",\"eNodeB_259\"]": {
+      "sig": [
+        3,
+        "minor",
+        [
+          "call_drop_above_target",
+          "prb_utilization_high"
+        ]
+      ],
+      "notified_sig": [
+        3,
+        "minor",
+        [
+          "call_drop_above_target",
+          "prb_utilization_high"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:13.244917+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_259",
+      "site_id": "Site_4"
+    },
+    "[\"perf\",\"eNodeB_360\"]": {
+      "sig": [
+        9,
+        "critical",
+        [
+          "call_drop_high",
+          "rrc_success_low",
+          "throughput_low"
+        ]
+      ],
+      "notified_sig": [
+        9,
+        "critical",
+        [
+          "call_drop_high",
+          "rrc_success_low",
+          "throughput_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:13.318143+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_360",
+      "site_id": "Site_74"
+    },
+    "[\"perf\",\"eNodeB_480\"]": {
+      "sig": [
+        6,
+        "major",
+        [
+          "call_drop_above_target",
+          "handover_success_low",
+          "prb_utilization_high"
+        ]
+      ],
+      "notified_sig": [
+        6,
+        "major",
+        [
+          "call_drop_above_target",
+          "handover_success_low",
+          "prb_utilization_high"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:13.389848+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_480",
+      "site_id": "Site_32"
+    },
+    "[\"perf\",\"eNodeB_198\"]": {
+      "sig": [
+        7,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        7,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:13.436036+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_198",
+      "site_id": "Site_43"
+    },
+    "[\"perf\",\"eNodeB_452\"]": {
+      "sig": [
+        6,
+        "major",
+        [
+          "handover_success_low",
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        6,
+        "major",
+        [
+          "handover_success_low",
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:13.504318+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_452",
+      "site_id": "Site_90"
+    },
+    "[\"perf\",\"eNodeB_358\"]": {
+      "sig": [
+        10,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        10,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:13.572898+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_358",
+      "site_id": "Site_44"
+    },
+    "[\"perf\",\"eNodeB_256\"]": {
+      "sig": [
+        7,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "prb_utilization_high"
+        ]
+      ],
+      "notified_sig": [
+        7,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "prb_utilization_high"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:13.642939+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_256",
+      "site_id": "Site_94"
+    },
+    "[\"perf\",\"eNodeB_488\"]": {
+      "sig": [
+        7,
+        "critical",
+        [
+          "call_drop_high",
+          "rrc_success_low",
+          "throughput_below_target"
+        ]
+      ],
+      "notified_sig": [
+        7,
+        "critical",
+        [
+          "call_drop_high",
+          "rrc_success_low",
+          "throughput_below_target"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:13.707057+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_488",
+      "site_id": "Site_50"
+    },
+    "[\"perf\",\"eNodeB_386\"]": {
+      "sig": [
+        7,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        7,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:13.793206+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_386",
+      "site_id": "Site_61"
+    },
+    "[\"perf\",\"eNodeB_469\"]": {
+      "sig": [
+        3,
+        "minor",
+        [
+          "call_drop_high"
+        ]
+      ],
+      "notified_sig": [
+        3,
+        "minor",
+        [
+          "call_drop_high"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:13.878413+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_469",
+      "site_id": "Site_5"
+    },
+    "[\"perf\",\"eNodeB_308\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:13.960340+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_308",
+      "site_id": "Site_31"
+    },
+    "[\"perf\",\"eNodeB_261\"]": {
+      "sig": [
+        9,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        9,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:14.030194+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_261",
+      "site_id": "Site_9"
+    },
+    "[\"perf\",\"eNodeB_258\"]": {
+      "sig": [
+        3,
+        "minor",
+        [
+          "call_drop_high"
+        ]
+      ],
+      "notified_sig": [
+        3,
+        "minor",
+        [
+          "call_drop_high"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:14.085791+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_258",
+      "site_id": "Site_92"
+    },
+    "[\"perf\",\"eNodeB_233\"]": {
+      "sig": [
+        11,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "prb_utilization_high",
+          "rrc_success_low",
+          "throughput_below_target"
+        ]
+      ],
+      "notified_sig": [
+        11,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "prb_utilization_high",
+          "rrc_success_low",
+          "throughput_below_target"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:14.154243+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_233",
+      "site_id": "Site_21"
+    },
+    "[\"perf\",\"eNodeB_144\"]": {
+      "sig": [
+        4,
+        "major",
+        [
+          "call_drop_above_target",
+          "handover_success_low"
+        ]
+      ],
+      "notified_sig": [
+        4,
+        "major",
+        [
+          "call_drop_above_target",
+          "handover_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:14.211646+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_144",
+      "site_id": "Site_77"
+    },
+    "[\"perf\",\"eNodeB_357\"]": {
+      "sig": [
+        4,
+        "major",
+        [
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        4,
+        "major",
+        [
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:14.301240+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_357",
+      "site_id": "Site_61"
+    },
+    "[\"perf\",\"eNodeB_316\"]": {
+      "sig": [
+        4,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "notified_sig": [
+        4,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:14.346274+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_316",
+      "site_id": "Site_66"
+    },
+    "[\"perf\",\"eNodeB_139\"]": {
+      "sig": [
+        4,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "notified_sig": [
+        4,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:14.417882+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_139",
+      "site_id": "Site_57"
+    },
+    "[\"perf\",\"eNodeB_285\"]": {
+      "sig": [
+        8,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        8,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:14.500848+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_285",
+      "site_id": "Site_24"
+    },
+    "[\"perf\",\"eNodeB_441\"]": {
+      "sig": [
+        7,
+        "critical",
+        [
+          "call_drop_high",
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        7,
+        "critical",
+        [
+          "call_drop_high",
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:14.595238+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_441",
+      "site_id": "Site_13"
+    },
+    "[\"perf\",\"eNodeB_490\"]": {
+      "sig": [
+        3,
+        "minor",
+        [
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        3,
+        "minor",
+        [
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:14.667686+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_490",
+      "site_id": "Site_81"
+    },
+    "[\"perf\",\"eNodeB_415\"]": {
+      "sig": [
+        11,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low",
+          "throughput_low"
+        ]
+      ],
+      "notified_sig": [
+        11,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low",
+          "throughput_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:14.748019+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_415",
+      "site_id": "Site_30"
+    },
+    "[\"perf\",\"eNodeB_247\"]": {
+      "sig": [
+        3,
+        "minor",
+        [
+          "call_drop_high"
+        ]
+      ],
+      "notified_sig": [
+        3,
+        "minor",
+        [
+          "call_drop_high"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:14.812150+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_247",
+      "site_id": "Site_39"
+    },
+    "[\"perf\",\"eNodeB_189\"]": {
+      "sig": [
+        3,
+        "minor",
+        [
+          "call_drop_above_target",
+          "handover_success_low"
+        ]
+      ],
+      "notified_sig": [
+        3,
+        "minor",
+        [
+          "call_drop_above_target",
+          "handover_success_low"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:14.875532+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_189",
+      "site_id": "Site_56"
+    },
+    "[\"perf\",\"eNodeB_443\"]": {
+      "sig": [
+        2,
+        "minor",
+        [
+          "handover_success_low"
+        ]
+      ],
+      "notified_sig": [
+        2,
+        "minor",
+        [
+          "handover_success_low"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:14.940848+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_443",
+      "site_id": "Site_55"
+    },
+    "[\"perf\",\"eNodeB_479\"]": {
+      "sig": [
+        10,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "prb_utilization_high",
+          "throughput_low"
+        ]
+      ],
+      "notified_sig": [
+        10,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "prb_utilization_high",
+          "throughput_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:15.028466+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_479",
+      "site_id": "Site_42"
+    },
+    "[\"perf\",\"eNodeB_217\"]": {
+      "sig": [
+        7,
+        "critical",
+        [
+          "call_drop_above_target",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        7,
+        "critical",
+        [
+          "call_drop_above_target",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:15.126779+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_217",
+      "site_id": "Site_64"
+    },
+    "[\"perf\",\"eNodeB_468\"]": {
+      "sig": [
+        3,
+        "minor",
+        [
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        3,
+        "minor",
+        [
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:15.202274+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_468",
+      "site_id": "Site_89"
+    },
+    "[\"perf\",\"eNodeB_268\"]": {
+      "sig": [
+        6,
+        "major",
+        [
+          "handover_success_low",
+          "rrc_success_low",
+          "throughput_below_target"
+        ]
+      ],
+      "notified_sig": [
+        6,
+        "major",
+        [
+          "handover_success_low",
+          "rrc_success_low",
+          "throughput_below_target"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:15.251445+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_268",
+      "site_id": "Site_97"
+    },
+    "[\"perf\",\"eNodeB_317\"]": {
+      "sig": [
+        3,
+        "minor",
+        [
+          "handover_success_low",
+          "prb_utilization_high"
+        ]
+      ],
+      "notified_sig": [
+        3,
+        "minor",
+        [
+          "handover_success_low",
+          "prb_utilization_high"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:15.332327+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_317",
+      "site_id": "Site_48"
+    },
+    "[\"perf\",\"eNodeB_167\"]": {
+      "sig": [
+        3,
+        "minor",
+        [
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        3,
+        "minor",
+        [
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:15.421378+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_167",
+      "site_id": "Site_29"
+    },
+    "[\"perf\",\"eNodeB_398\"]": {
+      "sig": [
+        8,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "throughput_low"
+        ]
+      ],
+      "notified_sig": [
+        8,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "throughput_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:15.489369+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_398",
+      "site_id": "Site_67"
+    },
+    "[\"perf\",\"eNodeB_403\"]": {
+      "sig": [
+        6,
+        "major",
+        [
+          "call_drop_high",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        6,
+        "major",
+        [
+          "call_drop_high",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:15.567985+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_403",
+      "site_id": "Site_73"
+    },
+    "[\"perf\",\"eNodeB_114\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "prb_utilization_high"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "prb_utilization_high"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:15.637048+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_114",
+      "site_id": "Site_25"
+    },
+    "[\"perf\",\"eNodeB_312\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:15.717425+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_312",
+      "site_id": "Site_80"
+    },
+    "[\"perf\",\"eNodeB_362\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "throughput_below_target"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "throughput_below_target"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:15.771577+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_362",
+      "site_id": "Site_42"
+    },
+    "[\"perf\",\"eNodeB_310\"]": {
+      "sig": [
+        4,
+        "major",
+        [
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        4,
+        "major",
+        [
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:15.826098+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_310",
+      "site_id": "Site_63"
+    },
+    "[\"perf\",\"eNodeB_270\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "handover_success_low",
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "handover_success_low",
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:15.909541+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_270",
+      "site_id": "Site_42"
+    },
+    "[\"perf\",\"eNodeB_451\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:16.085018+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_451",
+      "site_id": "Site_67"
+    },
+    "[\"perf\",\"eNodeB_430\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "throughput_below_target"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "throughput_below_target"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:16.156517+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_430",
+      "site_id": "Site_29"
+    },
+    "[\"perf\",\"eNodeB_135\"]": {
+      "sig": [
+        7,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        7,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:16.219412+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_135",
+      "site_id": "Site_70"
+    },
+    "[\"perf\",\"eNodeB_355\"]": {
+      "sig": [
+        7,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        7,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:16.285535+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_355",
+      "site_id": "Site_20"
+    },
+    "[\"perf\",\"eNodeB_400\"]": {
+      "sig": [
+        4,
+        "major",
+        [
+          "call_drop_high",
+          "prb_utilization_high"
+        ]
+      ],
+      "notified_sig": [
+        4,
+        "major",
+        [
+          "call_drop_high",
+          "prb_utilization_high"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:16.349437+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_400",
+      "site_id": "Site_33"
+    },
+    "[\"perf\",\"eNodeB_267\"]": {
+      "sig": [
+        3,
+        "minor",
+        [
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        3,
+        "minor",
+        [
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:16.413438+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_267",
+      "site_id": "Site_57"
+    },
+    "[\"perf\",\"eNodeB_330\"]": {
+      "sig": [
+        6,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "prb_utilization_high"
+        ]
+      ],
+      "notified_sig": [
+        6,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "prb_utilization_high"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:16.477120+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_330",
+      "site_id": "Site_45"
+    },
+    "[\"perf\",\"eNodeB_363\"]": {
+      "sig": [
+        2,
+        "minor",
+        [
+          "handover_success_low"
+        ]
+      ],
+      "notified_sig": [
+        2,
+        "minor",
+        [
+          "handover_success_low"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:16.518247+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_363",
+      "site_id": "Site_25"
+    },
+    "[\"perf\",\"eNodeB_207\"]": {
+      "sig": [
+        4,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "notified_sig": [
+        4,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:16.583786+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_207",
+      "site_id": "Site_59"
+    },
+    "[\"perf\",\"eNodeB_397\"]": {
+      "sig": [
+        4,
+        "major",
+        [
+          "call_drop_above_target",
+          "prb_utilization_high"
+        ]
+      ],
+      "notified_sig": [
+        4,
+        "major",
+        [
+          "call_drop_above_target",
+          "prb_utilization_high"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:16.651286+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_397",
+      "site_id": "Site_64"
+    },
+    "[\"perf\",\"eNodeB_182\"]": {
+      "sig": [
+        8,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "prb_utilization_high",
+          "throughput_below_target"
+        ]
+      ],
+      "notified_sig": [
+        8,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "prb_utilization_high",
+          "throughput_below_target"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:16.693856+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_182",
+      "site_id": "Site_4"
+    },
+    "[\"perf\",\"eNodeB_306\"]": {
+      "sig": [
+        10,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low",
+          "throughput_below_target"
+        ]
+      ],
+      "notified_sig": [
+        10,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low",
+          "throughput_below_target"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:16.758804+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_306",
+      "site_id": "Site_78"
+    },
+    "[\"perf\",\"eNodeB_350\"]": {
+      "sig": [
+        3,
+        "minor",
+        [
+          "call_drop_above_target",
+          "handover_success_low"
+        ]
+      ],
+      "notified_sig": [
+        3,
+        "minor",
+        [
+          "call_drop_above_target",
+          "handover_success_low"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:16.823339+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_350",
+      "site_id": "Site_63"
+    },
+    "[\"perf\",\"eNodeB_100\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:16.884126+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_100",
+      "site_id": "Site_29"
+    },
+    "[\"perf\",\"eNodeB_281\"]": {
+      "sig": [
+        2,
+        "minor",
+        [
+          "prb_utilization_high"
+        ]
+      ],
+      "notified_sig": [
+        2,
+        "minor",
+        [
+          "prb_utilization_high"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:16.944923+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_281",
+      "site_id": "Site_71"
+    },
+    "[\"perf\",\"eNodeB_276\"]": {
+      "sig": [
+        7,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        7,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:17.007317+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_276",
+      "site_id": "Site_80"
+    },
+    "[\"perf\",\"eNodeB_427\"]": {
+      "sig": [
+        6,
+        "major",
+        [
+          "call_drop_high",
+          "prb_utilization_high",
+          "throughput_below_target"
+        ]
+      ],
+      "notified_sig": [
+        6,
+        "major",
+        [
+          "call_drop_high",
+          "prb_utilization_high",
+          "throughput_below_target"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:17.069235+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_427",
+      "site_id": "Site_33"
+    },
+    "[\"perf\",\"eNodeB_201\"]": {
+      "sig": [
+        11,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low",
+          "throughput_low"
+        ]
+      ],
+      "notified_sig": [
+        11,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low",
+          "throughput_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:17.136060+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_201",
+      "site_id": "Site_17"
+    },
+    "[\"perf\",\"eNodeB_370\"]": {
+      "sig": [
+        2,
+        "minor",
+        [
+          "handover_success_low"
+        ]
+      ],
+      "notified_sig": [
+        2,
+        "minor",
+        [
+          "handover_success_low"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:17.179229+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_370",
+      "site_id": "Site_68"
+    },
+    "[\"perf\",\"eNodeB_115\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:17.241688+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_115",
+      "site_id": "Site_92"
+    },
+    "[\"perf\",\"eNodeB_269\"]": {
+      "sig": [
+        8,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        8,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:17.304553+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_269",
+      "site_id": "Site_98"
+    },
+    "[\"perf\",\"eNodeB_216\"]": {
+      "sig": [
+        7,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        7,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:17.349253+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_216",
+      "site_id": "Site_27"
+    },
+    "[\"perf\",\"eNodeB_241\"]": {
+      "sig": [
+        4,
+        "major",
+        [
+          "handover_success_low",
+          "prb_utilization_high"
+        ]
+      ],
+      "notified_sig": [
+        4,
+        "major",
+        [
+          "handover_success_low",
+          "prb_utilization_high"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:17.391860+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_241",
+      "site_id": "Site_100"
+    },
+    "[\"perf\",\"eNodeB_113\"]": {
+      "sig": [
+        8,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        8,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:17.456571+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_113",
+      "site_id": "Site_20"
+    },
+    "[\"perf\",\"eNodeB_341\"]": {
+      "sig": [
+        4,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "notified_sig": [
+        4,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:17.518921+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_341",
+      "site_id": "Site_42"
+    },
+    "[\"perf\",\"eNodeB_206\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:17.581015+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_206",
+      "site_id": "Site_61"
+    },
+    "[\"perf\",\"eNodeB_327\"]": {
+      "sig": [
+        8,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        8,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:17.643086+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_327",
+      "site_id": "Site_74"
+    },
+    "[\"perf\",\"eNodeB_248\"]": {
+      "sig": [
+        4,
+        "major",
+        [
+          "prb_utilization_high",
+          "throughput_below_target"
+        ]
+      ],
+      "notified_sig": [
+        4,
+        "major",
+        [
+          "prb_utilization_high",
+          "throughput_below_target"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:17.705647+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_248",
+      "site_id": "Site_19"
+    },
+    "[\"perf\",\"eNodeB_104\"]": {
+      "sig": [
+        8,
+        "critical",
+        [
+          "handover_success_low",
+          "prb_utilization_high",
+          "rrc_success_low",
+          "throughput_low"
+        ]
+      ],
+      "notified_sig": [
+        8,
+        "critical",
+        [
+          "handover_success_low",
+          "prb_utilization_high",
+          "rrc_success_low",
+          "throughput_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:17.750196+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_104",
+      "site_id": "Site_84"
+    },
+    "[\"perf\",\"eNodeB_494\"]": {
+      "sig": [
+        3,
+        "minor",
+        [
+          "call_drop_high"
+        ]
+      ],
+      "notified_sig": [
+        3,
+        "minor",
+        [
+          "call_drop_high"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:17.814580+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_494",
+      "site_id": "Site_25"
+    },
+    "[\"perf\",\"eNodeB_235\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "call_drop_above_target",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "call_drop_above_target",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:17.882360+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_235",
+      "site_id": "Site_93"
+    },
+    "[\"perf\",\"eNodeB_405\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "rrc_success_low",
+          "throughput_below_target"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "rrc_success_low",
+          "throughput_below_target"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:17.928161+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_405",
+      "site_id": "Site_73"
+    },
+    "[\"perf\",\"eNodeB_473\"]": {
+      "sig": [
+        2,
+        "minor",
+        [
+          "prb_utilization_high"
+        ]
+      ],
+      "notified_sig": [
+        2,
+        "minor",
+        [
+          "prb_utilization_high"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:17.971053+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_473",
+      "site_id": "Site_41"
+    },
+    "[\"perf\",\"eNodeB_418\"]": {
+      "sig": [
+        7,
+        "critical",
+        [
+          "call_drop_above_target",
+          "handover_success_low",
+          "prb_utilization_high",
+          "throughput_below_target"
+        ]
+      ],
+      "notified_sig": [
+        7,
+        "critical",
+        [
+          "call_drop_above_target",
+          "handover_success_low",
+          "prb_utilization_high",
+          "throughput_below_target"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:18.038372+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_418",
+      "site_id": "Site_9"
+    },
+    "[\"perf\",\"eNodeB_208\"]": {
+      "sig": [
+        6,
+        "major",
+        [
+          "call_drop_high",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        6,
+        "major",
+        [
+          "call_drop_high",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:18.107350+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_208",
+      "site_id": "Site_22"
+    },
+    "[\"perf\",\"eNodeB_445\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:18.153090+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_445",
+      "site_id": "Site_21"
+    },
+    "[\"perf\",\"eNodeB_329\"]": {
+      "sig": [
+        2,
+        "minor",
+        [
+          "handover_success_low"
+        ]
+      ],
+      "notified_sig": [
+        2,
+        "minor",
+        [
+          "handover_success_low"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:18.215243+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_329",
+      "site_id": "Site_85"
+    },
+    "[\"perf\",\"eNodeB_242\"]": {
+      "sig": [
+        2,
+        "minor",
+        [
+          "call_drop_above_target"
+        ]
+      ],
+      "notified_sig": [
+        2,
+        "minor",
+        [
+          "call_drop_above_target"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:18.282001+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_242",
+      "site_id": "Site_18"
+    },
+    "[\"perf\",\"eNodeB_292\"]": {
+      "sig": [
+        7,
+        "critical",
+        [
+          "call_drop_above_target",
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        7,
+        "critical",
+        [
+          "call_drop_above_target",
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:18.343672+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_292",
+      "site_id": "Site_44"
+    },
+    "[\"perf\",\"eNodeB_335\"]": {
+      "sig": [
+        10,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        10,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:18.412508+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_335",
+      "site_id": "Site_99"
+    },
+    "[\"perf\",\"eNodeB_416\"]": {
+      "sig": [
+        8,
+        "critical",
+        [
+          "call_drop_above_target",
+          "handover_success_low",
+          "rrc_success_low",
+          "throughput_below_target"
+        ]
+      ],
+      "notified_sig": [
+        8,
+        "critical",
+        [
+          "call_drop_above_target",
+          "handover_success_low",
+          "rrc_success_low",
+          "throughput_below_target"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:18.456149+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_416",
+      "site_id": "Site_90"
+    },
+    "[\"perf\",\"eNodeB_449\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "handover_success_low",
+          "throughput_low"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "handover_success_low",
+          "throughput_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:18.520909+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_449",
+      "site_id": "Site_100"
+    },
+    "[\"perf\",\"eNodeB_120\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "call_drop_above_target",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "call_drop_above_target",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:18.566524+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_120",
+      "site_id": "Site_100"
+    },
+    "[\"perf\",\"eNodeB_463\"]": {
+      "sig": [
+        2,
+        "minor",
+        [
+          "prb_utilization_high"
+        ]
+      ],
+      "notified_sig": [
+        2,
+        "minor",
+        [
+          "prb_utilization_high"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:18.630857+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_463",
+      "site_id": "Site_15"
+    },
+    "[\"perf\",\"eNodeB_434\"]": {
+      "sig": [
+        3,
+        "minor",
+        [
+          "call_drop_high"
+        ]
+      ],
+      "notified_sig": [
+        3,
+        "minor",
+        [
+          "call_drop_high"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:18.694808+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_434",
+      "site_id": "Site_61"
+    },
+    "[\"perf\",\"eNodeB_191\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "call_drop_above_target",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "call_drop_above_target",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:18.739617+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_191",
+      "site_id": "Site_30"
+    },
+    "[\"perf\",\"eNodeB_238\"]": {
+      "sig": [
+        2,
+        "minor",
+        [
+          "throughput_below_target"
+        ]
+      ],
+      "notified_sig": [
+        2,
+        "minor",
+        [
+          "throughput_below_target"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:18.802639+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_238",
+      "site_id": "Site_58"
+    },
+    "[\"perf\",\"eNodeB_196\"]": {
+      "sig": [
+        3,
+        "minor",
+        [
+          "call_drop_high"
+        ]
+      ],
+      "notified_sig": [
+        3,
+        "minor",
+        [
+          "call_drop_high"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:18.866194+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_196",
+      "site_id": "Site_76"
+    },
+    "[\"perf\",\"eNodeB_487\"]": {
+      "sig": [
+        6,
+        "major",
+        [
+          "call_drop_above_target",
+          "handover_success_low",
+          "prb_utilization_high"
+        ]
+      ],
+      "notified_sig": [
+        6,
+        "major",
+        [
+          "call_drop_above_target",
+          "handover_success_low",
+          "prb_utilization_high"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:18.930665+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_487",
+      "site_id": "Site_67"
+    },
+    "[\"perf\",\"eNodeB_237\"]": {
+      "sig": [
+        3,
+        "minor",
+        [
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        3,
+        "minor",
+        [
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:18.997613+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_237",
+      "site_id": "Site_85"
+    },
+    "[\"perf\",\"eNodeB_263\"]": {
+      "sig": [
+        3,
+        "minor",
+        [
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        3,
+        "minor",
+        [
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:19.060516+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_263",
+      "site_id": "Site_56"
+    },
+    "[\"perf\",\"eNodeB_161\"]": {
+      "sig": [
+        9,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low",
+          "throughput_low"
+        ]
+      ],
+      "notified_sig": [
+        9,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low",
+          "throughput_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:19.123972+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_161",
+      "site_id": "Site_22"
+    },
+    "[\"perf\",\"eNodeB_321\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:19.167132+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_321",
+      "site_id": "Site_98"
+    },
+    "[\"perf\",\"eNodeB_326\"]": {
+      "sig": [
+        4,
+        "major",
+        [
+          "call_drop_above_target",
+          "handover_success_low"
+        ]
+      ],
+      "notified_sig": [
+        4,
+        "major",
+        [
+          "call_drop_above_target",
+          "handover_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:19.231115+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_326",
+      "site_id": "Site_77"
+    },
+    "[\"perf\",\"eNodeB_145\"]": {
+      "sig": [
+        7,
+        "critical",
+        [
+          "handover_success_low",
+          "prb_utilization_high",
+          "throughput_low"
+        ]
+      ],
+      "notified_sig": [
+        7,
+        "critical",
+        [
+          "handover_success_low",
+          "prb_utilization_high",
+          "throughput_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:19.298280+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_145",
+      "site_id": "Site_33"
+    },
+    "[\"perf\",\"eNodeB_203\"]": {
+      "sig": [
+        8,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        8,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:19.340728+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_203",
+      "site_id": "Site_5"
+    },
+    "[\"perf\",\"eNodeB_132\"]": {
+      "sig": [
+        8,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        8,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:19.407288+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_132",
+      "site_id": "Site_63"
+    },
+    "[\"perf\",\"eNodeB_133\"]": {
+      "sig": [
+        2,
+        "minor",
+        [
+          "handover_success_low",
+          "prb_utilization_high"
+        ]
+      ],
+      "notified_sig": [
+        2,
+        "minor",
+        [
+          "handover_success_low",
+          "prb_utilization_high"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:19.475830+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_133",
+      "site_id": "Site_45"
+    },
+    "[\"perf\",\"eNodeB_215\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:19.548802+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_215",
+      "site_id": "Site_43"
+    },
+    "[\"perf\",\"eNodeB_106\"]": {
+      "sig": [
+        9,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "prb_utilization_high",
+          "throughput_below_target"
+        ]
+      ],
+      "notified_sig": [
+        9,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "prb_utilization_high",
+          "throughput_below_target"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:19.610492+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_106",
+      "site_id": "Site_24"
+    },
+    "[\"perf\",\"eNodeB_495\"]": {
+      "sig": [
+        10,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low",
+          "throughput_low"
+        ]
+      ],
+      "notified_sig": [
+        10,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low",
+          "throughput_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:19.653127+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_495",
+      "site_id": "Site_20"
+    },
+    "[\"perf\",\"eNodeB_175\"]": {
+      "sig": [
+        3,
+        "minor",
+        [
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        3,
+        "minor",
+        [
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:19.717917+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_175",
+      "site_id": "Site_54"
+    },
+    "[\"perf\",\"eNodeB_123\"]": {
+      "sig": [
+        3,
+        "minor",
+        [
+          "call_drop_high"
+        ]
+      ],
+      "notified_sig": [
+        3,
+        "minor",
+        [
+          "call_drop_high"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:19.779645+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_123",
+      "site_id": "Site_28"
+    },
+    "[\"perf\",\"eNodeB_284\"]": {
+      "sig": [
+        10,
+        "critical",
+        [
+          "call_drop_high",
+          "prb_utilization_high",
+          "rrc_success_low",
+          "throughput_below_target"
+        ]
+      ],
+      "notified_sig": [
+        10,
+        "critical",
+        [
+          "call_drop_high",
+          "prb_utilization_high",
+          "rrc_success_low",
+          "throughput_below_target"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:19.847823+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_284",
+      "site_id": "Site_73"
+    },
+    "[\"perf\",\"eNodeB_393\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:19.890171+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_393",
+      "site_id": "Site_92"
+    },
+    "[\"perf\",\"eNodeB_450\"]": {
+      "sig": [
+        4,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "notified_sig": [
+        4,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:19.956267+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_450",
+      "site_id": "Site_47"
+    },
+    "[\"perf\",\"eNodeB_223\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "call_drop_high",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:20.024354+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_223",
+      "site_id": "Site_47"
+    },
+    "[\"perf\",\"eNodeB_414\"]": {
+      "sig": [
+        8,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        8,
+        "critical",
+        [
+          "call_drop_high",
+          "handover_success_low",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:20.088333+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_414",
+      "site_id": "Site_31"
+    },
+    "[\"perf\",\"eNodeB_280\"]": {
+      "sig": [
+        2,
+        "minor",
+        [
+          "call_drop_above_target"
+        ]
+      ],
+      "notified_sig": [
+        2,
+        "minor",
+        [
+          "call_drop_above_target"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:20.132820+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_280",
+      "site_id": "Site_10"
+    },
+    "[\"perf\",\"eNodeB_383\"]": {
+      "sig": [
+        3,
+        "minor",
+        [
+          "throughput_low"
+        ]
+      ],
+      "notified_sig": [
+        3,
+        "minor",
+        [
+          "throughput_low"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:20.198422+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_383",
+      "site_id": "Site_70"
+    },
+    "[\"perf\",\"eNodeB_481\"]": {
+      "sig": [
+        4,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "notified_sig": [
+        4,
+        "major",
+        [
+          "call_drop_high",
+          "handover_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:20.264492+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_481",
+      "site_id": "Site_47"
+    },
+    "[\"perf\",\"eNodeB_465\"]": {
+      "sig": [
+        4,
+        "major",
+        [
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        4,
+        "major",
+        [
+          "prb_utilization_high",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:20.308731+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_465",
+      "site_id": "Site_72"
+    },
+    "[\"perf\",\"eNodeB_484\"]": {
+      "sig": [
+        6,
+        "major",
+        [
+          "call_drop_high",
+          "rrc_success_low"
+        ]
+      ],
+      "notified_sig": [
+        6,
+        "major",
+        [
+          "call_drop_high",
+          "rrc_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:20.351612+00:00",
+      "regions": [
+        "Northeast"
+      ],
+      "node": "eNodeB_484",
+      "site_id": "Site_28"
+    },
+    "[\"perf\",\"eNodeB_342\"]": {
+      "sig": [
+        8,
+        "critical",
+        [
+          "handover_success_low",
+          "rrc_success_low",
+          "throughput_low"
+        ]
+      ],
+      "notified_sig": [
+        8,
+        "critical",
+        [
+          "handover_success_low",
+          "rrc_success_low",
+          "throughput_low"
+        ]
+      ],
+      "severity": "critical",
+      "last_seen": "2025-10-08T12:08:20.412071+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_342",
+      "site_id": "Site_26"
+    },
+    "[\"perf\",\"eNodeB_471\"]": {
+      "sig": [
+        6,
+        "major",
+        [
+          "handover_success_low",
+          "rrc_success_low",
+          "throughput_below_target"
+        ]
+      ],
+      "notified_sig": [
+        6,
+        "major",
+        [
+          "handover_success_low",
+          "rrc_success_low",
+          "throughput_below_target"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:20.476585+00:00",
+      "regions": [
+        "South"
+      ],
+      "node": "eNodeB_471",
+      "site_id": "Site_83"
+    },
+    "[\"perf\",\"eNodeB_298\"]": {
+      "sig": [
+        2,
+        "minor",
+        [
+          "handover_success_low"
+        ]
+      ],
+      "notified_sig": [
+        2,
+        "minor",
+        [
+          "handover_success_low"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:20.540019+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_298",
+      "site_id": "Site_74"
+    },
+    "[\"perf\",\"eNodeB_389\"]": {
+      "sig": [
+        5,
+        "major",
+        [
+          "rrc_success_low",
+          "throughput_below_target"
+        ]
+      ],
+      "notified_sig": [
+        5,
+        "major",
+        [
+          "rrc_success_low",
+          "throughput_below_target"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:20.603788+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_389",
+      "site_id": "Site_52"
+    },
+    "[\"perf\",\"eNodeB_240\"]": {
+      "sig": [
+        4,
+        "major",
+        [
+          "call_drop_above_target",
+          "handover_success_low"
+        ]
+      ],
+      "notified_sig": [
+        4,
+        "major",
+        [
+          "call_drop_above_target",
+          "handover_success_low"
+        ]
+      ],
+      "severity": "major",
+      "last_seen": "2025-10-08T12:08:20.672688+00:00",
+      "regions": [
+        "Midwest"
+      ],
+      "node": "eNodeB_240",
+      "site_id": "Site_9"
+    },
+    "[\"perf\",\"eNodeB_328\"]": {
+      "sig": [
+        3,
+        "minor",
+        [
+          "handover_success_low",
+          "latency_above_target"
+        ]
+      ],
+      "notified_sig": [
+        3,
+        "minor",
+        [
+          "handover_success_low",
+          "latency_above_target"
+        ]
+      ],
+      "severity": "minor",
+      "last_seen": "2025-10-08T12:08:16.015920+00:00",
+      "regions": [
+        "West"
+      ],
+      "node": "eNodeB_328",
+      "site_id": "Site_75"
+    }
+  },
+  "perf_meta": {
+    "csv_mtime": 1759925286.5177464,
+    "csv_hash": "38ff8fcc93001bda70c3debdef65ac197068aea6ec66db5ea3737d041e0c050f"
+  },
+  "config": {
+    "processed_ids": [
+      "0033bf2f69834c51a4c88c35b7b13b09",
+      "00827e52db0140bb9ea7c996e9fd7ce2",
+      "010fd285951d4dbd863083341e74920a",
+      "013350f79c1b4e5e88b5b47368d9a4c1",
+      "01ac7825ef5d432cb85767d356f84ebd",
+      "024916d8fd294e0f8e73e4017b4d0339",
+      "036e0db843d849a385520b0a6eae118a",
+      "03ef1394f1c849fe88000c0aa5737d12",
+      "05118819aeee4446b1689c685b591ce7",
+      "0583343d037749c4906e90f02261a77b",
+      "078aa7c56ce243409a8c9ae0da8ddcd1",
+      "097a205dc81043af8e6566531ecce4fe",
+      "0a1107c55fce4552a6a7be0868dc6964",
+      "0adb2b7988974892933729a4f10a6246",
+      "0ccfa22035f04c4ab177bf17d910292e",
+      "0d323646855545b2b08440de568f423d",
+      "0fc24f9cd8a54041ab47f964da7e6191",
+      "104a8c1539084a689df33e19dfafa4b3",
+      "108a33fc2ce74f2980ac8275f073acb7",
+      "10b53a3167f54b9dabfe46bda13e31d3",
+      "11230a637344456f96c11a1386ee5bda",
+      "128a9a539fcc431f978dc236fa9a337b",
+      "1367dabfdec0433980b89a44e1340af9",
+      "13d4e4d98c2a4893aec64d7e5ee62ec1",
+      "153a4a96b4a14a8aba4c25d6bf3fd1f7",
+      "1613e0c256e442e88bd4126ec003aec4",
+      "195d8329515b4251a0bbe833c4e8330a",
+      "1a81df605c70463eb42389beb976c801",
+      "1ab655f023084bceb8b62065603024d4",
+      "1d8d51deb9de423aacc73373923b3f29",
+      "1ea1fdbdb302479f8561a187593f6852",
+      "1f49b5388f084172a320851ac0c581a3",
+      "1f5cb750c1c84cdc8e512280700eeab5",
+      "215bade2770a413aa99284fec189c9c1",
+      "21b93cfc8f5c4ec8b998624cfd6bc3c4",
+      "22fd8e6611bf4ad7a943db8f89bcd4d0",
+      "2376031bb113400cbc48a4d7eeb49f0f",
+      "25ac6abb75aa4bba86c0d325cbca36ed",
+      "286463c467e34a5db197ff2ed2c7ec1d",
+      "2b67f4dfed1147ebb9c40feb5ee8a8b4",
+      "2b6e4ef3de6f42f090981c9608335453",
+      "2b90ccb1d00a47f097b0dd7b883a88ff",
+      "2bedd3effcf745dfa46ec6dff38466d4",
+      "2d729b60dc214d5087216275e2b08310",
+      "2df3b6cb94e846718874ec69d9e94652",
+      "2ec80d2303544cd38acd0f0d1911780a",
+      "334055d4118b4cd2b578dc8ad51d0a2e",
+      "35b8b0bf07cf406688482c543167e2b2",
+      "366761730068418eb09148e259ea39be",
+      "399ac954c47f4549854a7be4158e4558",
+      "3b2838fdc92b4327b7d4265e8294b838",
+      "3c76baf937534bf4b9f5d490183a3f83",
+      "3d4d5c4a98934cb9ba3c34bf4d8c92d2",
+      "3f8794fab62e4ea7a93cbb472e4f34b9",
+      "3f90dd8d06cb4c68bd9e51d8cf7d9047",
+      "40f543d7c089435695ebccd9cba96fd8",
+      "41f970ced94044b19cb590e3fb6a07f2",
+      "46604148decf4d489945e385190561e9",
+      "4a51b06b89224ebd817874c2d5427990",
+      "4b132293320f437a8ff6cec090987145",
+      "4b35fdec20d74cbb88c4d42ce6d3b6e0",
+      "56f5082d7fbb43e5acaa058470bf0387",
+      "58739d9408a64e53a5a060efc68306d8",
+      "5a0e08acd1424f4189ab8f8eefad68ea",
+      "5a3440e547744388b6536c3105671578",
+      "5e46ccb20bc84c6d96c1eb300e2a0af9",
+      "5f093795b0024924b54636279232d189",
+      "60cea78b88604cb6a9a260e143713d53",
+      "61982eccb5c94e9b97b020bff8485202",
+      "6215c59207084e46bae0bef43d2e8474",
+      "64d91771dbff4fe3a6a9aeabcaf0e3c6",
+      "65a09682b38c4dc0bb2b0586179eb851",
+      "6739ffcc535341c497846c6063a32092",
+      "68491132487f4c98b439af7f9870cb9b",
+      "6da8b69929fe409f92f1dbf6d0c1ab07",
+      "6e0b9dd2749749a0b6777e671ae5625f",
+      "720fdc5bf71941c79c002526ac8633a6",
+      "75e7291f10894ab781223aad09fa4d19",
+      "766be5bb14624e45bc64a27ed1ffe4d0",
+      "76ffb14711574c06b462442896819a2e",
+      "773f99d163fe40159de83bbd238c4042",
+      "7884eecddbd34b70a111cb44f1b44bc3",
+      "7a82d3d8a00a46328dab7620e931fb82",
+      "7b56196b58234d808bccbaab3adf7ae2",
+      "7b5a3a44303d4425ac9c2da97a08002d",
+      "7c30e0cdf6d64b72bf6e7b07357b3bbc",
+      "7c86096a3fc048128226410f978aa386",
+      "7f7927deeadc433c93a051992dfde166",
+      "832f885e8d764f5ab9ccc4638f290256",
+      "860fbf551d294677a7ae8236a621edff",
+      "874bddc733a04346b3d013d822c0a007",
+      "886a063a33a4435c924d4851de9a273b",
+      "88c0e22cfdb04d3ba9d19cd42686f367",
+      "89b95693bebc422db54561e9268cbd54",
+      "8eceb57452a24368bb8092190e6c5c01",
+      "8f9df3fba28e415d979aebbe6ee98db0",
+      "91799e19bd1e418bb28f533fe1b4fe10",
+      "92e87526662a40fda95250e9663c29dd",
+      "967de01307e34bbaaca0e919dfb7b7ba",
+      "972f76fb779840219e32f14b9560c413",
+      "990c463592af435998f350a594d68242",
+      "99d47837bd024cb882ef5fb5afabc85f",
+      "9b0c8ffaec924ae1a15d071fec8e2109",
+      "9b21fe3200c443e0ba6caedccf1c54ab",
+      "9bd95a60e0ad4abd8d152ae71d35131f",
+      "9ea784040a954b56bbf944774674b3c5",
+      "9f19ce737a1e439488333de3ae9e8124",
+      "9f54c85306664d8aabe74a1884e68073",
+      "a1cd64a4630a46dea9a0d1a91611c048",
+      "a2d97d3fbc0f4ebdaaf0c416d512cf20",
+      "a3a693d41faa4643af55f93871605537",
+      "a412750499c944118bd549c51f4c21a3",
+      "a5c0d36f7abb42ce8a9b555ce6420edd",
+      "a6893c45bc864a8d8b7152cad611de27",
+      "ad95b91830a04ecab9857e9df615d200",
+      "af565bde235942feaa9ef4855c98386a",
+      "afe5c92ad8f043fdbb3835e86683db30",
+      "b07a9cee9c6b49e4a0f07069276e414a",
+      "b127a790c23e49d58aa648ba352e7cda",
+      "baf4caf0ba9c4321bfa8221665b46ee2",
+      "bb2439ad235c402cbb9b240dbf5ace3e",
+      "bd0de81ddc7343a9a0de5f58932c061c",
+      "bf425d5094774ab382a46545f300c670",
+      "c2289856124b4a02856a839196ef18c8",
+      "c64c3f1b6cf445e3b3e4c3b3a9d538af",
+      "c6860ca65b9746619a5ed1f7af0eea15",
+      "c75e7769b3924279b22b77db324a96c5",
+      "c8583236ea88417a82b23941748ef41a",
+      "c8d745f818c24aafa9bd51f3db75ed83",
+      "c96361129e64450082ad04a577e32ba9",
+      "c979ce56cdb745b18798956615b67373",
+      "ca07e30fc553441091f90936d3c6b602",
+      "ca9587e5e5114bfc9feca8bf8563cc70",
+      "cc5e8a604af34438bb30201171289978",
+      "cfb441d567054e12b7445c081cadae52",
+      "d0536095fcad4576a22d497cdf1b7203",
+      "d1c2703f493942cfbb9815353ca4600b",
+      "d21ba015708146679f97bb1379eb54bc",
+      "d44a2736cec34163bcf520f89ba56f35",
+      "d46186c8056f45ce878760fe02265da4",
+      "d5f333a37bd9419dbe1416d970e8e173",
+      "d78c059d687e4755a71e043bdadbf500",
+      "d790748208ee4981a658aa33cb13f6c9",
+      "d96002116fd4457296943de0f7db8f54",
+      "dc5382ef2154410bb79291765c98957e",
+      "df82f9a3887a453993bcc66fd1a83452",
+      "e11a083c25e5400badc90f05734051b7",
+      "e140de07b7824298baacae7c52c0b3b3",
+      "e19d6961787a4b05b59305ec02ed584e",
+      "e250c66049814c15ad8088e37d49bffd",
+      "e59c9ecdf6b2417197d780862b7c213e",
+      "e7d62c9f673543f085aa614a7b0f3f34",
+      "e8257881a56040309434bbb8a4cb6a2a",
+      "e881f3fba2ce445cbcc84ec0143d5350",
+      "e8bac5ad5185486bb9aa2a40ce9de6eb",
+      "e98cc2a34b7c4569b8a052bc4eff1306",
+      "eab8bb71e05b41dc95d5d6d4e5d07374",
+      "ecaf8c6514d24360bd2b9afb43d2718e",
+      "ecc344985d49484d9e83458e674a285b",
+      "ed4a79b9404b4cd2b52bddf67ab429b0",
+      "efef23b4e62d44d2b927c6056c5c9c71",
+      "f02da73783a94b8b9fd19d900512128c",
+      "f065aa9042c647cd91d5d93f046ab0fd",
+      "f448cbb6ea9b48a39e50793df7f4d94b",
+      "f764160bd1a24a79bcf39d360d115505",
+      "f8b425e3a4574ef48f4535b0b18fe017",
+      "f8dcc70aeed44079a96bb020e6b0ec64",
+      "f9df00c344844f51b2743e0d35fe11a9",
+      "fa5515be7c9f4cf3b3f87a37aec2b895",
+      "faddc01d4e7449dd95d66e70aed30178",
+      "fc73f00907314fa2acc8cad684279f5e",
+      "fd8719cbf96244d98506f8eb182e0826",
+      "fe1edf669ac146b18930f1a941d4d444",
+      "fea93a6557f44b8a8f30216bc500be40",
+      "ff17f51cdece47c4974b5e3fcee88aea"
+    ]
+  }
+}

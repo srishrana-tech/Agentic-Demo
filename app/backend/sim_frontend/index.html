@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>RAN Ops Console</title>
+<!-- prevent favicon 404 -->
+<style>
+:root{
+  --bg: #0b1b3a; --bg-2: #0f274d; --card: #102a56; --card-2:#0c2145;
+  --text:#e6f1ff; --muted:#a3b3cc; --accent:#4cc9f0; --accent-2:#00b4d8;
+  --ok:#2dd881; --warn:#f8c537; --danger:#ff6b6b; --table-border:#183562;
+  --shadow: 0 10px 24px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background: radial-gradient(1000px 500px at 10% 0%, #0f274d 0%, #0b1b3a 55%, #081531 100%);
+  color:var(--text);
+  font:16px/1.5 system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+}
+.app-header{
+  display:flex; align-items:center; justify-content:space-between;
+  padding:18px 24px; position:sticky; top:0; z-index:10;
+  background: linear-gradient(0deg, rgba(8,21,49,.4), rgba(8,21,49,.4));
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid #122a52;
+}
+.brand{display:flex; gap:12px; align-items:center}
+.logo{width:36px; height:36px}
+.subtitle{margin:0; color:var(--muted)}
+.header-actions{display:flex; gap:10px; align-items:center}
+.container{max-width: 1100px; margin: 24px auto; padding: 0 16px}
+.grid-2{display:grid; grid-template-columns:1fr 1fr; gap:24px}
+@media (max-width: 900px){ .grid-2{ grid-template-columns: 1fr } }
+.card{
+  background: linear-gradient(180deg, var(--card), var(--card-2));
+  border:1px solid #123060; border-radius:14px; box-shadow: var(--shadow);
+  padding:18px; margin-bottom:24px;
+}
+.card-head{display:flex; align-items:center; justify-content:space-between; margin-bottom:12px}
+.card h2{margin:0; font-size:1.2rem}
+.hint{color:var(--muted); margin-top:8px}
+.kpi-grid{display:grid; grid-template-columns: repeat(3, 1fr); gap:12px}
+.kpi{border:1px solid var(--table-border); border-radius:12px; padding:12px; background:#0d2450}
+.kpi .title{color:var(--muted); font-size:.9rem}
+.kpi .val{font-size:1.2rem; font-weight:600}
+.filters{display:flex; gap:10px; align-items:center}
+.select, input[type="search"], input[type="text"], input[type="number"]{
+  background:#0c1f42; color:var(--text);
+  border:1px solid #1a3b6e; border-radius:10px; padding:10px;
+  outline:none; box-shadow:none;
+}
+.select:focus, input:focus{border-color:var(--accent)}
+.table-wrap{overflow:auto; border-radius:12px; border:1px solid var(--table-border)}
+table{width:100%; border-collapse:collapse}
+thead th{
+  background:#0c2145; color:#cfe4ff; text-align:left; padding:10px;
+  font-weight:600; border-bottom:1px solid var(--table-border);
+}
+tbody td{padding:10px; border-top:1px solid var(--table-border)}
+tbody tr:nth-child(odd){background:#0b2246}
+tbody tr:nth-child(even){background:#092040}
+tbody tr.highlight{outline:2px solid var(--accent-2)}
+.form{display:flex; flex-direction:column; gap:12px}
+.form-row{display:flex; flex-direction:column; gap:6px}
+.actions{display:flex; gap:10px; align-items:center}
+.btn{
+  padding:10px 14px; border-radius:10px; cursor:pointer;
+  border:1px solid #1a3b6e; color:var(--text); background:#0c1f42;
+}
+.btn:hover{border-color:var(--accent)}
+.btn-primary{background:linear-gradient(90deg,#1e6091,#0b5ea6); border-color:#1f6db3}
+.btn-secondary{background:#103261}
+.btn-ghost{background:transparent; border-color:#264b82}
+.btn-danger{background:linear-gradient(90deg,#c44545,#9d2b2b); border-color:#b23a3a}
+.pill{padding:6px 10px; border-radius:999px; font-size:.85rem}
+.pill-ok{background:rgba(45,216,129,.15); color:var(--ok); border:1px solid rgba(45,216,129,.35)}
+.pill-warn{background:rgba(248,197,55,.15); color:var(--warn); border:1px solid rgba(248,197,55,.35)}
+.pill-muted{background:rgba(76,201,240,.12); color:var(--accent); border:1px solid rgba(76,201,240,.35)}
+.toast{
+  position:fixed; bottom:20px; right:20px; min-width:220px;
+  background:#0c2145; border:1px solid #15407a; color:var(--text);
+  border-radius:12px; padding:12px 14px; box-shadow:var(--shadow);
+  opacity:0; transform:translateY(5px); transition:all .25s ease;
+}
+.toast.show{opacity:1; transform:translateY(0)}
+.activity{display:flex; flex-direction:column; gap:10px}
+.activity .entry{
+  border:1px solid var(--table-border); background:#0a1e3e;
+  border-radius:12px; padding:12px;
+}
+.entry h3{margin:0 0 6px 0; font-size:1rem}
+.entry pre{margin:8px 0 0 0; white-space:pre-wrap; word-break:break-word}
+.footer{text-align:center; padding:22px; color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="app-header">
+  <div class="brand">
+    <svg viewBox="0 0 24 24" class="logo" aria-hidden="true">
+      <circle cx="12" cy="12" r="10" fill="none" stroke="var(--accent)" stroke-width="2"/>
+      <path d="M4 12h16M12 4v16" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+    <div>
+      <h1>RAN Ops Console</h1>
+      <p class="subtitle">Network KPIs, Health & Alarms</p>
+      <div class="actions">
+        <button class="btn" id="mplsBtn" title="Open MPLS Alarm page in new tab"><a href="http://localhost:9091/mpls-alarm.html">MPLS</a></button>
+      </div>
+    </div>
+  </div>
+  <div class="header-actions">
+    <span id="health-pill" class="pill pill-muted">Checking…</span>
+    <button id="refresh-btn" class="btn btn-secondary" title="Refresh"><span>⟳</span> Refresh</button>
+  </div>
+</header>
+
+<main class="container">
+  <section class="card">
+    <div class="card-head">
+      <h2>Thresholds</h2>
+      <small id="api-base-label"></small>
+    </div>
+    <div id="thresholds" class="kpi-grid" aria-live="polite"></div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Healthy Nodes</h2>
+      <div class="filters">
+        <input id="node-search" type="search" placeholder="Search node/site…" />
+        <select id="node-select" class="select">
+          <option value="" disabled selected>Choose a node…</option>
+        </select>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table id="nodes-table">
+        <thead>
+          <tr>
+            <th>Network Element</th><th>Site</th><th>TP (Mbps)</th><th>Latency (ms)</th>
+            <th>CDR (%)</th><th>HO SR (%)</th><th>PRB (%)</th><th>RRC SR (%)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="hint">Tip: Select a node above to prefill action forms.</p>
+  </section>
+
+  <section class="grid-2">
+    <div class="card">
+      <div class="card-head"><h2>Degrade Latency</h2></div>
+      <form id="latency-form" class="form">
+        <div class="form-row">
+          <label for="lat-node">Node</label>
+          <input id="lat-node" name="node" type="text" placeholder="e.g., eNodeB_181" list="node-datalist" />
+          <datalist id="node-datalist"></datalist>
+        </div>
+        <div class="form-row">
+          <label for="lat-new">Explicit new latency (ms)</label>
+          <input id="lat-new" name="new_latency" type="number" step="0.1" min="0" placeholder="> 80.0" />
+        </div>
+        <div class="form-row">
+          <label for="lat-delta">Increase by (Δ ms)</label>
+          <input id="lat-delta" name="delta_ms" type="number" step="0.1" min="0.1" value="5.0" />
+        </div>
+        <div class="actions">
+          <button type="submit" class="btn btn-primary">Apply</button>
+          <button type="reset" class="btn btn-ghost">Clear</button>
+        </div>
+        <p class="hint">Provide <b>new_latency</b> (must be &gt; threshold) or a <b>delta_ms</b>. If node is omitted, backend uses the first healthy node.</p>
+      </form>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h2>Create Critical Alarm</h2></div>
+      <form id="alarm-form" class="form">
+        <div class="form-row">
+          <label for="al-node">Node (optional)</label>
+          <input id="al-node" name="node" type="text" placeholder="e.g., eNodeB_181" list="node-datalist" />
+        </div>
+        <div class="form-row">
+          <label for="al-site">Site ID (optional)</label>
+          <input id="al-site" name="site_id" type="text" placeholder="e.g., Site_42" />
+        </div>
+        <div class="form-row">
+          <label for="al-type">Alarm Type</label>
+          <select id="al-type" name="alarm_type" class="select"></select>
+        </div>
+        <div class="form-row">
+          <label for="al-desc">Description</label>
+          <input id="al-desc" name="description" type="text" placeholder="Manual critical event" />
+        </div>
+        <div class="form-row">
+          <label for="al-ip">IP (optional)</label>
+          <input id="al-ip" name="ip_address" type="text" placeholder="10.x.x.x (auto if blank)" />
+        </div>
+        <div class="actions">
+          <button type="submit" class="btn btn-danger">Create Alarm</button>
+          <button type="reset" class="btn btn-ghost">Clear</button>
+        </div>
+        <p class="hint">If IP is blank, backend generates a private 10.x.x.x address; if node or site is missing, backend infers the other where possible.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Activity</h2>
+      <div class="actions"><button id="clear-log" class="btn btn-ghost">Clear Log</button></div>
+    </div>
+    <div id="activity" class="activity" aria-live="polite"></div>
+  </section>
+</main>
+
+<footer class="footer"><small>© RAN Ops. Dark‑blue UI crafted for your FastAPI backend.</small></footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script>
+const API_BASE_DEFAULT = 'http://localhost:9550';
+const urlParams = new URLSearchParams(location.search);
+const API = (urlParams.get('api') || API_BASE_DEFAULT).replace(/\/+$/, '');
+
+const ALARM_TYPES = [
+  "Latency Breached", 
+  "Cell Down","Power Failure","Link Down","License Expiry","Backhaul Failure",
+  "Transmission Failure","Clock Sync Lost","Over Temperature","Fan Failure","PIM Detected","Interface Down","Node Down"
+];
+
+const state = { nodes: [], thresholds: null };
+const el = sel => document.querySelector(sel);
+const fmt = num => (num == null) ? '-' : Number(num).toFixed(2);
+function toast(msg){ const t = el('#toast'); t.textContent = msg; t.classList.add('show'); setTimeout(()=> t.classList.remove('show'), 2500); }
+async function getJSON(path){ const res = await fetch(`${API}${path}`); if(!res.ok) throw new Error(`${res.status} ${res.statusText}`); return res.json(); }
+async function postJSON(path, body){
+  const res = await fetch(`${API}${path}`, { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body) });
+  const json = await res.json().catch(()=>({}));
+  if(!res.ok) throw new Error(json?.detail || `${res.status} ${res.statusText}`);
+  return json;
+}
+
+function setApiBaseLabel(){ el('#api-base-label').textContent = `API: ${API}`; }
+async function loadHealth(){
+  try{ const h = await getJSON('/health'); if(h?.status === 'ok'){ el('#health-pill').textContent='Healthy'; el('#health-pill').className='pill pill-ok'; } else { el('#health-pill').textContent='Unknown'; el('#health-pill').className='pill pill-warn'; } }
+  catch{ el('#health-pill').textContent='Unavailable'; el('#health-pill').className='pill pill-warn'; }
+}
+async function loadThresholds(){
+  try{
+    const t = await getJSON('/thresholds');
+    state.thresholds = t;
+    const grid = el('#thresholds');
+    const items = [
+      {k:'PERF_TP_LOW', label:'Min Throughput (Mbps)'},
+      {k:'PERF_LAT_HIGH', label:'Max Latency (ms)'},
+      {k:'PERF_CDR_HIGH', label:'Max CDR (%)'},
+      {k:'PERF_HO_SR_LOW', label:'Min HO SR (%)'},
+      {k:'PERF_PRB_HIGH', label:'Max PRB (%)'},
+      {k:'PERF_RRC_SR_LOW', label:'Min RRC SR (%)'},
+    ];
+    grid.innerHTML = items.map(it => `<div class="kpi"><div class="title">${it.label}</div><div class="val">${t[it.k]}</div></div>`).join('');
+  }catch(e){ el('#thresholds').innerHTML = `<div class="hint">Failed to load thresholds: ${e.message}</div>`; }
+}
+function populateNodeSelect(nodes){
+  const sel = el('#node-select');
+  sel.innerHTML = `<option value="" disabled selected>Choose a node…</option>` + nodes.map(n => `<option value="${n.Network_Element}">${n.Network_Element} (${n.Site_ID})</option>`).join('');
+  const dl = el('#node-datalist'); dl.innerHTML = nodes.map(n => `<option value="${n.Network_Element}">${n.Network_Element} (${n.Site_ID})</option>`).join('');
+}
+function renderNodesTable(nodes){
+  const tb = el('#nodes-table tbody');
+  tb.innerHTML = nodes.map(n => `
+    <tr data-ne="${n.Network_Element}">
+      <td><code>${n.Network_Element}</code></td>
+      <td><code>${n.Site_ID}</code></td>
+      <td>${fmt(n.Throughput_Mbps)}</td>
+      <td>${fmt(n.Latency_ms)}</td>
+      <td>${fmt(n.Call_Drop_Rate_pct)}</td>
+      <td>${fmt(n.Handover_Success_Rate_pct)}</td>
+      <td>${fmt(n.PRB_Utilization_pct)}</td>
+      <td>${fmt(n.RRC_Success_Rate_pct)}</td>
+    </tr>
+  `).join('');
+  tb.querySelectorAll('tr').forEach(tr => {
+    tr.addEventListener('click', () => {
+      const ne = tr.getAttribute('data-ne');
+      el('#node-select').value = ne; el('#lat-node').value = ne; el('#al-node').value = ne;
+      tb.querySelectorAll('tr').forEach(r => r.classList.remove('highlight')); tr.classList.add('highlight');
+      toast(`Selected ${ne}`);
+    });
+  });
+}
+async function loadHealthyNodes(){
+  try{
+    const data = await getJSON('/healthy-nodes');
+    const nodes = (data.nodes || []).map(n => ({
+      Network_Element: n.Network_Element, Site_ID: n.Site_ID,
+      Throughput_Mbps: n.Throughput_Mbps, Latency_ms: n.Latency_ms,
+      Call_Drop_Rate_pct: n.Call_Drop_Rate_pct, Handover_Success_Rate_pct: n.Handover_Success_Rate_pct,
+      PRB_Utilization_pct: n.PRB_Utilization_pct, RRC_Connection_Attempts: n.RRC_Connection_Attempts,
+      Successful_RRC_Connections: n.Successful_RRC_Connections, RRC_Success_Rate_pct: n.RRC_Success_Rate_pct
+    }));
+    state.nodes = nodes; populateNodeSelect(nodes); renderNodesTable(nodes);
+  }catch(e){ renderNodesTable([]); toast(`Failed to load healthy nodes: ${e.message}`); }
+}
+el('#node-search').addEventListener('input', (ev) => {
+  const q = ev.target.value.toLowerCase();
+  const filtered = state.nodes.filter(n =>
+    (n.Network_Element || '').toLowerCase().includes(q) ||
+    (n.Site_ID || '').toLowerCase().includes(q)
+  );
+  renderNodesTable(filtered);
+});
+el('#node-select').addEventListener('change', (ev)=>{
+  const ne = ev.target.value; el('#lat-node').value = ne; el('#al-node').value = ne;
+});
+// --- Degrade latency form (with alarm display) ---
+el('#latency-form').addEventListener('submit', async (ev)=>{
+  ev.preventDefault();
+
+  const node = el('#lat-node').value.trim();
+  const new_latency = el('#lat-new').value ? Number(el('#lat-new').value) : null;
+  const delta_ms = el('#lat-delta').value ? Number(el('#lat-delta').value) : 5.0;
+
+  try{
+    const payload = { node: node || null, new_latency, delta_ms };
+    const res = await postJSON('/degrade-latency', payload);
+
+    // Show the latency degradation result (existing behavior)
+    addActivity('Latency Degraded', res.markdown);
+    toast(`Latency updated for ${res.node}`);
+
+    // NEW: If backend returned an alarm_event, render it
+    if (res.alarm_event) {
+      const ae = res.alarm_event;
+      const alarmText = [
+        `Alarm_ID: ${ae.Alarm_ID}`,
+        `Type: ${ae.Alarm_Type}`,
+        `Severity: ${ae.Severity}`,
+        `Node: ${ae.Network_Element} (${ae.Site_ID})`,
+        `IP: ${ae.IP_Address}`,
+        `Timestamp: ${ae.Timestamp}`
+      ].join('\n');
+
+      addActivity('Critical Alarm (Latency Breached)', alarmText);
+      toast(`Alarm ${ae.Alarm_ID} created`);
+    }
+
+    // Refresh nodes to reflect updated latency value
+    await loadHealthyNodes();
+  }catch(e){
+    toast(e.message, 'warn');
+    addActivity('Latency Error', e.message);
+  }
+});
+
+function populateAlarmTypes(){
+  const s = el('#al-type');
+  s.innerHTML = ALARM_TYPES.map(t => `<option value="${t}">${t}</option>`).join('');
+}
+
+
+el('#alarm-form').addEventListener('submit', async (ev)=>{
+  ev.preventDefault();
+  const payload = {
+    node: el('#al-node').value.trim() || null,
+    site_id: el('#al-site').value.trim() || null,
+    alarm_type: el('#al-type').value,
+    description: el('#al-desc').value.trim() || null,
+    ip_address: el('#al-ip').value.trim() || null,
+  };
+  try{
+    const res = await postJSON('/alarms/critical', payload);
+    addActivity('Critical Alarm', res.markdown); toast(`Alarm ${res.event.Alarm_ID} created`);
+  }catch(e){ toast(e.message); addActivity('Alarm Error', e.message); }
+});
+function addActivity(title, content){
+  const wrap = el('#activity');
+  const entry = document.createElement('div'); entry.className = 'entry';
+  const h3 = document.createElement('h3'); h3.textContent = title;
+  const pre = document.createElement('pre'); pre.textContent = content;
+  entry.appendChild(h3); entry.appendChild(pre); wrap.prepend(entry);
+}
+
+el('#clear-log').addEventListener('click', ()=> el('#activity').innerHTML='');
+el('#refresh-btn').addEventListener('click', async ()=>{
+  await Promise.all([loadHealth(), loadThresholds(), loadHealthyNodes()]);
+  toast('Refreshed');
+});
+(async function init(){ setApiBaseLabel(); populateAlarmTypes(); await Promise.all([loadHealth(), loadThresholds(), loadHealthyNodes()]); })();
+</script>
+</body>
+</html>

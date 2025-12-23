@@ -1,0 +1,79 @@
+TicketID,Status,Priority,OpenTime,CloseTime,SLA,Region,City,ReportedBy,SourceSystem,NodeID,FaultID,AssignedGroup,Assignee,RootCauseCategory,ResolutionSummary
+TK5G001,Closed,P1,2025-08-12 05:20:00,2025-08-12 06:30:00,2h,Haryana,Rewari,NOC,FMSystem,ND5001,FLT5G001,Field-Ops-Rewari,fieldtech7,Power,Restored commercial power and restarted gNodeB
+TK5G002,Closed,P2,2025-08-13 13:50:00,2025-08-13 14:30:00,4h,Haryana,Rewari,NOC,FMSystem,ND5003,FLT5G002,Field-Ops-Rewari,fieldtech6,Hardware,Replaced AC unit and cleared temperature alarm
+TK5G003,Closed,P2,2025-08-13 09:15:00,2025-08-13 10:00:00,4h,Haryana,Rewari,NOC,PMSystem,ND5002,FLT5G003,RAN-Ops,ranops3,Transport,Replaced SFP module and optimized fronthaul latency
+TK5G004,Closed,P1,2025-08-11 03:20:00,2025-08-11 04:10:00,2h,Haryana,Gurugram,NOC,FMSystem,ND5004,FLT5G004,RAN-Core,coreops1,Software,Applied patch and restarted CU processes
+TK5G005,Closed,P2,2025-08-13 11:10:00,2025-08-13 12:00:00,4h,Delhi,New Delhi,NOC,FMSystem,ND5007,FLT5G005,5G-Core,coreops2,Interface,Restarted SBI stack and verified AMF registration
+TK5G006,Closed,P1,2025-08-12 22:20:00,2025-08-12 23:10:00,2h,Delhi,New Delhi,NOC,FMSystem,ND5009,FLT5G006,5G-Core,coreops3,Hardware,Replaced UPF line card and restored session flow
+TK5G007,Closed,P3,2025-08-14 08:05:00,2025-08-14 08:45:00,6h,Haryana,Gurugram,NOC,PMSystem,ND5011,FLT5G007,5G-Core,coreops4,Load,Redistributed traffic and reduced CPU utilization
+TK5G008,Closed,P2,2025-08-14 07:15:00,2025-08-14 08:00:00,4h,Delhi,New Delhi,NOC,PMSystem,ND5012,FLT5G008,RAN-Ops,ranops5,Interference,Adjusted tilt and reduced RRC failures
+TK5G100,Closed,P2,2025-08-14 08:19:00,2025-08-14 09:06:00,2h,Delhi,New Delhi,NOC,FMSystem,ND5016,FLT5G100,5G-Core,tech9,Interface,Replaced UPF line card and restored session flow
+TK5G101,Closed,P2,2025-08-13 23:41:00,2025-08-14 00:42:00,2h,Delhi,New Delhi,NOC,PMSystem,ND5018,FLT5G101,5G-Core,tech9,Power,Adjusted tilt and reduced RRC failures
+TK5G102,Closed,P3,2025-08-13 16:57:00,2025-08-13 17:52:00,2h,Haryana,Gurugram,NOC,PMSystem,ND5004,FLT5G102,RAN-Ops,tech6,Hardware,Replaced UPF line card and restored session flow
+TK5G103,Closed,P2,2025-08-11 07:25:00,2025-08-11 08:24:00,2h,Delhi,New Delhi,NOC,PMSystem,ND5007,FLT5G103,RAN-Core,tech2,Transport,Adjusted tilt and reduced RRC failures
+TK5G104,Closed,P2,2025-08-10 15:15:00,2025-08-10 16:30:00,2h,Delhi,New Delhi,NOC,PMSystem,ND5010,FLT5G104,RAN-Ops,tech6,Interface,Replaced AC unit and cleared temperature alarm
+TK5G105,Closed,P1,2025-08-14 22:58:00,2025-08-14 23:36:00,2h,Haryana,Gurugram,NOC,PMSystem,ND5014,FLT5G105,5G-Core,tech1,Load,Restored commercial power and restarted gNodeB
+TK5G106,Closed,P2,2025-08-14 16:09:00,2025-08-14 17:25:00,2h,Haryana,Rewari,NOC,PMSystem,ND5012,FLT5G106,RAN-Ops,tech4,Load,Redistributed traffic and reduced CPU utilization
+TK5G107,Closed,P2,2025-08-14 09:40:00,2025-08-14 11:06:00,2h,Delhi,New Delhi,NOC,FMSystem,ND5015,FLT5G107,5G-Core,tech4,Hardware,Replaced UPF line card and restored session flow
+TK5G108,Closed,P2,2025-08-10 09:22:00,2025-08-10 10:03:00,2h,Delhi,New Delhi,NOC,PMSystem,ND5017,FLT5G108,RAN-Core,tech1,Hardware,Replaced AC unit and cleared temperature alarm
+TK5G109,Closed,P2,2025-08-11 19:14:00,2025-08-11 20:37:00,2h,Haryana,Gurugram,NOC,PMSystem,ND5014,FLT5G109,Field-Ops-Rewari,tech8,Software,Replaced SFP module and optimized fronthaul latency
+TK5G110,Closed,P2,2025-08-10 13:38:00,2025-08-10 14:15:00,2h,Haryana,Gurugram,NOC,FMSystem,ND5004,FLT5G110,RAN-Core,tech4,Power,Adjusted tilt and reduced RRC failures
+TK5G111,Closed,P1,2025-08-10 06:37:00,2025-08-10 07:54:00,2h,Haryana,Gurugram,NOC,PMSystem,ND5012,FLT5G111,RAN-Core,tech1,Power,Redistributed traffic and reduced CPU utilization
+TK5G112,Closed,P1,2025-08-10 08:38:00,2025-08-10 09:59:00,2h,Haryana,Gurugram,NOC,FMSystem,ND5003,FLT5G112,RAN-Ops,tech2,Transport,Replaced UPF line card and restored session flow
+TK5G113,Closed,P2,2025-08-11 20:26:00,2025-08-11 20:56:00,2h,Haryana,Rewari,NOC,PMSystem,ND5008,FLT5G113,RAN-Ops,tech9,Power,Restored commercial power and restarted gNodeB
+TK5G114,Closed,P3,2025-08-13 04:47:00,2025-08-13 05:58:00,2h,Haryana,Gurugram,NOC,PMSystem,ND5004,FLT5G114,Field-Ops-Rewari,tech2,Transport,Replaced AC unit and cleared temperature alarm
+TK5G115,Closed,P3,2025-08-11 08:02:00,2025-08-11 09:25:00,2h,Haryana,Gurugram,NOC,FMSystem,ND5014,FLT5G115,RAN-Ops,tech2,Interference,Replaced SFP module and optimized fronthaul latency
+TK5G116,Closed,P1,2025-08-12 23:22:00,2025-08-12 23:54:00,2h,Haryana,Gurugram,NOC,FMSystem,ND5006,FLT5G116,RAN-Core,tech3,Transport,Replaced UPF line card and restored session flow
+TK5G117,Closed,P2,2025-08-12 00:06:00,2025-08-12 01:31:00,2h,Haryana,Rewari,NOC,FMSystem,ND5007,FLT5G117,5G-Core,tech4,Interface,Replaced AC unit and cleared temperature alarm
+TK5G118,Closed,P3,2025-08-10 20:05:00,2025-08-10 21:28:00,2h,Haryana,Gurugram,NOC,FMSystem,ND5013,FLT5G118,5G-Core,tech2,Software,Adjusted tilt and reduced RRC failures
+TK5G119,Closed,P2,2025-08-12 12:29:00,2025-08-12 13:40:00,2h,Delhi,New Delhi,NOC,PMSystem,ND5001,FLT5G119,RAN-Core,tech9,Load,Replaced SFP module and optimized fronthaul latency
+TK5G120,Closed,P2,2025-08-12 03:33:00,2025-08-12 04:43:00,2h,Delhi,New Delhi,NOC,FMSystem,ND5018,FLT5G120,Field-Ops-Rewari,tech6,Load,Redistributed traffic and reduced CPU utilization
+TK5G121,Closed,P3,2025-08-14 09:49:00,2025-08-14 10:24:00,2h,Haryana,Gurugram,NOC,FMSystem,ND5019,FLT5G121,Field-Ops-Rewari,tech1,Hardware,Replaced AC unit and cleared temperature alarm
+TK5G122,Closed,P1,2025-08-10 22:59:00,2025-08-10 23:59:00,2h,Haryana,Rewari,NOC,PMSystem,ND5005,FLT5G122,5G-Core,tech3,Software,Adjusted tilt and reduced RRC failures
+TK5G123,Closed,P1,2025-08-13 01:39:00,2025-08-13 02:51:00,2h,Delhi,New Delhi,NOC,FMSystem,ND5006,FLT5G123,Field-Ops-Rewari,tech4,Interface,Replaced AC unit and cleared temperature alarm
+TK5G124,Closed,P3,2025-08-14 01:46:00,2025-08-14 03:12:00,2h,Delhi,New Delhi,NOC,FMSystem,ND5016,FLT5G124,Field-Ops-Rewari,tech7,Hardware,Replaced UPF line card and restored session flow
+TK5G125,Closed,P3,2025-08-14 17:05:00,2025-08-14 18:06:00,2h,Haryana,Rewari,NOC,FMSystem,ND5014,FLT5G125,RAN-Ops,tech5,Load,Replaced AC unit and cleared temperature alarm
+TK5G126,Closed,P3,2025-08-13 02:23:00,2025-08-13 03:04:00,2h,Delhi,New Delhi,NOC,FMSystem,ND5013,FLT5G126,RAN-Ops,tech3,Power,Redistributed traffic and reduced CPU utilization
+TK5G127,Closed,P2,2025-08-12 00:05:00,2025-08-12 01:29:00,2h,Haryana,Gurugram,NOC,PMSystem,ND5012,FLT5G127,RAN-Core,tech5,Interference,Replaced AC unit and cleared temperature alarm
+TK5G128,Closed,P2,2025-08-10 06:34:00,2025-08-10 07:31:00,2h,Haryana,Rewari,NOC,PMSystem,ND5005,FLT5G128,5G-Core,tech4,Power,Applied patch and restarted CU processes
+TK5G129,Closed,P3,2025-08-14 23:57:00,2025-08-15 00:46:00,2h,Delhi,New Delhi,NOC,FMSystem,ND5016,FLT5G129,Field-Ops-Rewari,tech7,Interference,Replaced SFP module and optimized fronthaul latency
+TK5G130,Closed,P1,2025-08-13 05:15:00,2025-08-13 06:05:00,2h,Delhi,New Delhi,NOC,PMSystem,ND5003,FLT5G130,RAN-Core,tech9,Load,Replaced AC unit and cleared temperature alarm
+TK5G131,Closed,P3,2025-08-13 16:12:00,2025-08-13 17:20:00,2h,Delhi,New Delhi,NOC,FMSystem,ND5018,FLT5G131,RAN-Core,tech7,Hardware,Replaced AC unit and cleared temperature alarm
+TK5G132,Closed,P1,2025-08-13 07:03:00,2025-08-13 07:54:00,2h,Delhi,New Delhi,NOC,FMSystem,ND5004,FLT5G132,5G-Core,tech7,Software,Redistributed traffic and reduced CPU utilization
+TK5G133,Closed,P3,2025-08-12 06:03:00,2025-08-12 07:32:00,2h,Delhi,New Delhi,NOC,PMSystem,ND5011,FLT5G133,Field-Ops-Rewari,tech2,Hardware,Restored commercial power and restarted gNodeB
+TK5G134,Closed,P1,2025-08-11 12:50:00,2025-08-11 14:04:00,2h,Delhi,New Delhi,NOC,PMSystem,ND5002,FLT5G134,RAN-Core,tech10,Software,Replaced AC unit and cleared temperature alarm
+TK5G135,Closed,P3,2025-08-12 02:08:00,2025-08-12 03:21:00,2h,Haryana,Rewari,NOC,PMSystem,ND5013,FLT5G135,RAN-Ops,tech3,Interference,Replaced SFP module and optimized fronthaul latency
+TK5G136,Closed,P2,2025-08-10 07:16:00,2025-08-10 07:46:00,2h,Haryana,Rewari,NOC,PMSystem,ND5015,FLT5G136,RAN-Ops,tech7,Interference,Applied patch and restarted CU processes
+TK5G137,Closed,P2,2025-08-14 13:10:00,2025-08-14 14:32:00,2h,Delhi,New Delhi,NOC,FMSystem,ND5016,FLT5G137,RAN-Core,tech1,Software,Redistributed traffic and reduced CPU utilization
+TK5G138,Closed,P2,2025-08-10 14:30:00,2025-08-10 15:33:00,2h,Haryana,Rewari,NOC,FMSystem,ND5004,FLT5G138,Field-Ops-Rewari,tech8,Load,Replaced UPF line card and restored session flow
+TK5G139,Closed,P2,2025-08-12 19:09:00,2025-08-12 20:07:00,2h,Delhi,New Delhi,NOC,PMSystem,ND5007,FLT5G139,RAN-Core,tech6,Load,Replaced UPF line card and restored session flow
+TK5G140,Closed,P2,2025-08-13 08:31:00,2025-08-13 09:13:00,2h,Haryana,Rewari,NOC,FMSystem,ND5002,FLT5G140,Field-Ops-Rewari,tech7,Power,Restarted SBI stack and verified AMF registration
+TK5G141,Closed,P2,2025-08-11 05:50:00,2025-08-11 06:49:00,2h,Haryana,Gurugram,NOC,FMSystem,ND5016,FLT5G141,Field-Ops-Rewari,tech10,Hardware,Restarted SBI stack and verified AMF registration
+TK5G142,Closed,P3,2025-08-11 06:33:00,2025-08-11 07:25:00,2h,Delhi,New Delhi,NOC,FMSystem,ND5018,FLT5G142,5G-Core,tech2,Interference,Applied patch and restarted CU processes
+TK5G143,Closed,P2,2025-08-10 08:50:00,2025-08-10 10:12:00,2h,Haryana,Rewari,NOC,FMSystem,ND5004,FLT5G143,RAN-Core,tech4,Interface,Restarted SBI stack and verified AMF registration
+TK5G144,Closed,P3,2025-08-14 12:37:00,2025-08-14 13:27:00,2h,Delhi,New Delhi,NOC,FMSystem,ND5013,FLT5G144,5G-Core,tech7,Power,Replaced UPF line card and restored session flow
+TK5G145,Closed,P2,2025-08-13 12:09:00,2025-08-13 13:25:00,2h,Delhi,New Delhi,NOC,FMSystem,ND5001,FLT5G145,RAN-Ops,tech2,Transport,Replaced SFP module and optimized fronthaul latency
+TK5G146,Closed,P3,2025-08-14 15:28:00,2025-08-14 16:56:00,2h,Haryana,Rewari,NOC,FMSystem,ND5009,FLT5G146,RAN-Core,tech5,Hardware,Applied patch and restarted CU processes
+TK5G147,Closed,P2,2025-08-13 05:03:00,2025-08-13 05:38:00,2h,Delhi,New Delhi,NOC,PMSystem,ND5002,FLT5G147,RAN-Ops,tech1,Interface,Adjusted tilt and reduced RRC failures
+TK5G148,Closed,P1,2025-08-11 20:26:00,2025-08-11 21:09:00,2h,Haryana,Gurugram,NOC,FMSystem,ND5011,FLT5G148,RAN-Ops,tech7,Software,Restarted SBI stack and verified AMF registration
+TK5G149,Closed,P2,2025-08-12 15:50:00,2025-08-12 16:33:00,2h,Delhi,New Delhi,NOC,PMSystem,ND5020,FLT5G149,5G-Core,tech8,Load,Replaced AC unit and cleared temperature alarm
+TK5G150,Closed,P2,2025-08-13 18:50:00,2025-08-13 19:57:00,2h,Delhi,New Delhi,NOC,PMSystem,ND5012,FLT5G150,RAN-Core,tech4,Interference,Replaced SFP module and optimized fronthaul latency
+TK5G151,Closed,P3,2025-08-12 05:14:00,2025-08-12 06:30:00,2h,Delhi,New Delhi,NOC,PMSystem,ND5010,FLT5G151,Field-Ops-Rewari,tech4,Transport,Replaced AC unit and cleared temperature alarm
+TK5G152,Closed,P1,2025-08-11 09:13:00,2025-08-11 10:17:00,2h,Haryana,Gurugram,NOC,PMSystem,ND5019,FLT5G152,Field-Ops-Rewari,tech3,Power,Restored commercial power and restarted gNodeB
+TK5G153,Closed,P1,2025-08-10 07:09:00,2025-08-10 08:36:00,2h,Delhi,New Delhi,NOC,FMSystem,ND5013,FLT5G153,RAN-Core,tech4,Interface,Replaced SFP module and optimized fronthaul latency
+TK5G154,Closed,P3,2025-08-10 12:10:00,2025-08-10 13:32:00,2h,Haryana,Gurugram,NOC,PMSystem,ND5010,FLT5G154,5G-Core,tech1,Load,Applied patch and restarted CU processes
+TK5G155,Closed,P1,2025-08-14 07:10:00,2025-08-14 07:56:00,2h,Delhi,New Delhi,NOC,PMSystem,ND5007,FLT5G155,Field-Ops-Rewari,tech4,Hardware,Restarted SBI stack and verified AMF registration
+TK5G156,Closed,P2,2025-08-13 18:16:00,2025-08-13 19:12:00,2h,Delhi,New Delhi,NOC,PMSystem,ND5003,FLT5G156,5G-Core,tech8,Hardware,Restored commercial power and restarted gNodeB
+TK5G157,Closed,P1,2025-08-10 18:50:00,2025-08-10 19:36:00,2h,Haryana,Rewari,NOC,FMSystem,ND5007,FLT5G157,5G-Core,tech2,Interference,Replaced SFP module and optimized fronthaul latency
+TK5G158,Closed,P3,2025-08-13 21:12:00,2025-08-13 22:22:00,2h,Haryana,Gurugram,NOC,PMSystem,ND5008,FLT5G158,RAN-Core,tech8,Power,Restored commercial power and restarted gNodeB
+TK5G159,Closed,P1,2025-08-11 05:12:00,2025-08-11 06:01:00,2h,Delhi,New Delhi,NOC,PMSystem,ND5020,FLT5G159,RAN-Core,tech9,Load,Replaced UPF line card and restored session flow
+TK5G160,Closed,P1,2025-08-12 17:24:00,2025-08-12 18:44:00,2h,Haryana,Gurugram,NOC,PMSystem,ND5020,FLT5G160,RAN-Core,tech5,Power,Adjusted tilt and reduced RRC failures
+TK5G161,Closed,P3,2025-08-10 01:45:00,2025-08-10 03:10:00,2h,Haryana,Gurugram,NOC,PMSystem,ND5006,FLT5G161,RAN-Core,tech10,Interference,Adjusted tilt and reduced RRC failures
+TK5G162,Closed,P3,2025-08-11 23:40:00,2025-08-12 00:36:00,2h,Delhi,New Delhi,NOC,PMSystem,ND5006,FLT5G162,RAN-Core,tech5,Power,Adjusted tilt and reduced RRC failures
+TK5G163,Closed,P1,2025-08-13 17:13:00,2025-08-13 17:47:00,2h,Delhi,New Delhi,NOC,FMSystem,ND5012,FLT5G163,5G-Core,tech6,Interface,Applied patch and restarted CU processes
+TK5G164,Closed,P3,2025-08-11 10:51:00,2025-08-11 12:07:00,2h,Delhi,New Delhi,NOC,FMSystem,ND5018,FLT5G164,RAN-Ops,tech2,Interface,Redistributed traffic and reduced CPU utilization
+TK5G165,Closed,P1,2025-08-12 12:30:00,2025-08-12 13:20:00,2h,Haryana,Rewari,NOC,FMSystem,ND5013,FLT5G165,Field-Ops-Rewari,tech7,Interface,Restarted SBI stack and verified AMF registration
+TK5G166,Closed,P2,2025-08-13 04:50:00,2025-08-13 05:36:00,2h,Haryana,Rewari,NOC,PMSystem,ND5009,FLT5G166,RAN-Ops,tech7,Load,Restarted SBI stack and verified AMF registration
+TK5G167,Closed,P2,2025-08-10 00:18:00,2025-08-10 01:40:00,2h,Haryana,Gurugram,NOC,FMSystem,ND5005,FLT5G167,5G-Core,tech4,Transport,Replaced SFP module and optimized fronthaul latency
+TK5G168,Closed,P2,2025-08-14 04:52:00,2025-08-14 05:49:00,2h,Delhi,New Delhi,NOC,FMSystem,ND5012,FLT5G168,Field-Ops-Rewari,tech3,Interface,Replaced UPF line card and restored session flow
+TK5G169,Closed,P1,2025-08-10 11:31:00,2025-08-10 12:13:00,2h,Delhi,New Delhi,NOC,FMSystem,ND5020,FLT5G169,Field-Ops-Rewari,tech10,Software,Restarted SBI stack and verified AMF registration

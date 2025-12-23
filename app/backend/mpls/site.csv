@@ -1,0 +1,15 @@
+﻿SiteID,SiteName,SiteType,Site Location,Region,State,MaintenancePoint,Latitude,Longitude,SiteStatus,FacilityID,MaintenancePointCode
+SITE_MUM_DC,MUM_DC,Data Center,"Santacruz East, Mumbai, MH 400055, India",West,Maharashtra,MP_901,19.076,72.8777,Active,FAC_9001,MPC_901
+SITE_MUM_DC,MUM_DC,Data Center,"Santacruz East, Mumbai, MH 400055, India",West,Maharashtra,MP_901,19.076,72.8777,Active,FAC_9001,MPC_901
+SITE_NGP_POP,NGP_POP,Core POP,"Sitabuldi, Nagpur, MH 440001, India",West,Maharashtra,MP_905,21.1458,79.0882,Active,FAC_9005,MPC_905
+SITE_HYD_POP,HYD_POP,Core POP,"Banjara Hills, Hyderabad, TS 500034, India",South,Telangana,MP_906,17.385,78.4867,Active,FAC_9006,MPC_906
+SITE_PUN_OFF,PUN_Office,Customer Site,"Magarpatta, Pune, MH 411028, India",West,Maharashtra,MP_902,18.5204,73.8567,Active,FAC_9002,MPC_902
+SITE_PUN_OFF,PUN_Office,Customer Site,"Magarpatta, Pune, MH 411028, India",West,Maharashtra,MP_902,18.5204,73.8567,Active,FAC_9002,MPC_902
+SITE_BLR_OFF,BLR_Office,Customer Site,"Koramangala, Bengaluru, KA 560034, India",South,Karnataka,MP_903,12.9716,77.5946,Active,FAC_9003,MPC_903
+SITE_BLR_OFF,BLR_Office,Customer Site,"Koramangala, Bengaluru, KA 560034, India",South,Karnataka,MP_903,12.9716,77.5946,Active,FAC_9003,MPC_903
+SITE_DEL_OFF,DEL_Office,Customer Site,"Connaught Place, New Delhi, DL 110001, India",North,Delhi,MP_904,28.6139,77.209,Active,FAC_9004,MPC_904
+SITE_DEL_OFF,DEL_Office,Customer Site,"Connaught Place, New Delhi, DL 110001, India",North,Delhi,MP_904,28.6139,77.209,Active,FAC_9004,MPC_904
+SITE_MUM_DC,MUM_DC,Data Center,"Santacruz East, Mumbai, MH 400055, India",West,Maharashtra,MP_901,19.076,72.8777,Active,FAC_9001,MPC_901
+SITE_PUN_OFF,PUN_Office,Customer Site,"Magarpatta, Pune, MH 411028, India",West,Maharashtra,MP_902,18.5204,73.8567,Active,FAC_9002,MPC_902
+SITE_BLR_OFF,BLR_Office,Customer Site,"Koramangala, Bengaluru, KA 560034, India",South,Karnataka,MP_903,12.9716,77.5946,Active,FAC_9003,MPC_903
+SITE_DEL_OFF,DEL_Office,Customer Site,"Connaught Place, New Delhi, DL 110001, India",North,Delhi,MP_904,28.6139,77.209,Active,FAC_9004,MPC_904

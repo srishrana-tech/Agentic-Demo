@@ -1,0 +1,15 @@
+Nodename,EMSName,EquipSiteName,IPAddress,Hostname,EquipmentType,EquipmentStatus,ParentEquipment,ConnectedRouters,RouterID,Latency_ms
+pe_mum_core1,MPLS_NMS_1,MUM_DC,10.64.0.1,pe-mum-core1,Router,Operational,,ce_mum_hub1;p_ngp_core1;p_hyd_core1,501,2.3
+ce_mum_hub1,MPLS_NMS_1,MUM_DC,10.64.0.2,ce-mum-hub1,Router,Operational,pe_mum_core1,pe_mum_core1,502,2.8
+p_ngp_core1,MPLS_NMS_1,NGP_POP,10.64.10.1,p-ngp-core1,Router,Operational,,pe_mum_core1;pe_pun_edge1;p_hyd_core1;pe_del_edge1,503,10.4
+p_hyd_core1,MPLS_NMS_1,HYD_POP,10.64.20.1,p-hyd-core1,Router,Operational,,pe_mum_core1;pe_blr_edge1;p_ngp_core1,504,12.1
+pe_pun_edge1,MPLS_NMS_1,PUN_Office,10.64.1.1,pe-pun-edge1,Router,Operational,,ce_pun_cpe1;p_ngp_core1,505,15.2
+ce_pun_cpe1,MPLS_NMS_1,PUN_Office,10.64.1.2,ce-pun-cpe1,Router,Operational,pe_pun_edge1,pe_pun_edge1,506,18
+pe_blr_edge1,MPLS_NMS_1,BLR_Office,10.64.2.1,pe-blr-edge1,Router,Operational,,ce_blr_cpe1;p_hyd_core1,507,25.6
+ce_blr_cpe1,MPLS_NMS_1,BLR_Office,10.64.2.2,ce-blr-cpe1,Router,Operational,pe_blr_edge1,pe_blr_edge1,508,28.4
+pe_del_edge1,MPLS_NMS_1,DEL_Office,10.64.3.1,pe-del-edge1,Router,Operational,,ce_del_cpe1;p_ngp_core1,509,22.8
+ce_del_cpe1,MPLS_NMS_1,DEL_Office,10.64.3.2,ce-del-cpe1,Router,Operational,pe_del_edge1,pe_del_edge1,510,25.1
+vrf_CorpA_Hub,MPLS_NMS_1,MUM_DC,,vrf-corpA-hub,VRF,Operational,pe_mum_core1,,,
+vrf_CorpA_Pune,MPLS_NMS_1,PUN_Office,,vrf-corpA-pune,VRF,Operational,pe_pun_edge1,,,
+vrf_CorpA_Bengaluru,MPLS_NMS_1,BLR_Office,,vrf-corpA-bengaluru,VRF,Operational,pe_blr_edge1,,,
+vrf_CorpA_Delhi,MPLS_NMS_1,DEL_Office,,vrf-corpA-delhi,VRF,Operational,pe_del_edge1,,,

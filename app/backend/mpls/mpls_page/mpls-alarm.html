@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MPLS Alarm Console</title>
+  <style>
+    /* Color & typography inspired by the reference: dark blue base, light accents */
+    :root {
+      --bg: #0b1b3a;           /* deep navy */
+      --panel: #10254f;        /* slightly lighter */
+      --panel-2: #132c5d;      /* mid tone */
+      --accent: #4db5ff;       /* electric blue */
+      --accent-2: #6fe3ff;     /* cyan */
+      --text: #e6edf3;         /* off-white */
+      --muted: #a8b3c1;        /* muted text */
+      --success: #21c55d;      /* green */
+      --danger: #ff5263;       /* coral red */
+      --warning: #ffbe3d;      /* amber */
+      --shadow: rgba(0,0,0,.35);
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0; background: linear-gradient(180deg, #0a1733 0%, var(--bg) 35%, #09142d 100%);
+      color: var(--text);
+      font: 14px/1.5 system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Segoe UI Emoji";
+    }
+
+    header {
+      display: grid; grid-template-columns: 1fr auto; align-items: center;
+      padding: 20px clamp(16px, 4vw, 36px); background: #0a1733; border-bottom: 1px solid #0e2146;
+      position: sticky; top: 0; z-index: 5;
+    }
+    .brand { font-size: clamp(18px, 3vw, 24px); font-weight: 700; letter-spacing: .3px; }
+    .brand small { display:block; color: var(--muted); font-weight: 500; }
+
+    .pill {
+      display:inline-flex; gap:10px; align-items:center; padding:10px 14px; border-radius:999px;
+      background: #091d41; border: 1px solid #133266; box-shadow: 0 6px 18px var(--shadow);
+    }
+    .status-dot { width:10px; height:10px; border-radius:50%; background: var(--success); box-shadow:0 0 0 3px #0e2248 inset; }
+
+    main { padding: 24px clamp(16px, 4vw, 36px); max-width: 1100px; margin: 0 auto; }
+
+    .grid { display:grid; grid-template-columns: 1fr; gap: 20px; }
+    @media (min-width: 920px) { .grid { grid-template-columns: 1fr 1fr; } }
+
+    .card {
+      background: linear-gradient(180deg, var(--panel) 0%, var(--panel-2) 100%);
+      border: 1px solid #163a70; border-radius: var(--radius);
+      box-shadow: 0 16px 40px var(--shadow);
+      padding: 18px; position: relative; overflow: hidden;
+    }
+
+    .card h2 { margin: 0 0 10px; font-size: 18px; letter-spacing: .2px; }
+    .sub { color: var(--muted); font-size: 12px; margin-bottom: 12px; }
+
+    form { display: grid; gap: 12px; }
+    label { font-weight: 600; }
+    .row { display:grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .row-3 { display:grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+
+    input[type="text"], input[type="number"], select, textarea {
+      width: 100%; padding: 10px 12px; border-radius: 10px;
+      border: 1px solid #1b447d; background: #0b2149; color: var(--text);
+      outline: none; transition: border-color .2s ease;
+    }
+    textarea { min-height: 80px; resize: vertical; }
+    input:focus, select:focus, textarea:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(77,181,255,.15); }
+
+    .actions { display:flex; gap: 10px; flex-wrap: wrap; }
+    .btn {
+      padding: 10px 14px; border-radius: 12px; border: 1px solid #1b447d;
+      color: var(--text); background: #0b2149; cursor: pointer; font-weight: 600;
+      transition: transform .06s ease, box-shadow .2s ease, background .2s ease, border-color .2s ease;
+    }
+    .btn:hover { transform: translateY(-1px); box-shadow: 0 10px 24px var(--shadow); border-color: var(--accent); }
+    .btn.primary { background: linear-gradient(180deg, #1a4b86 0%, #0f2c54 100%); border-color: #2b63ad; }
+    .btn.success { background: linear-gradient(180deg, #1f8d52 0%, #156f40 100%); border-color: #2fad74; }
+    .btn.danger  { background: linear-gradient(180deg, #c73c50 0%, #932a39 100%); border-color: #e25468; }
+    .btn.ghost   { background: #0b2149; }
+
+    .meta { display:flex; gap: 16px; flex-wrap: wrap; font-size: 12px; color: var(--muted); }
+
+    .footer { margin-top: 28px; color: var(--muted); font-size: 12px; }
+    .badge { font-size: 11px; padding: 6px 10px; border-radius: 999px; border: 1px solid #1b447d; background:#0b2149; }
+
+    .toast { position: fixed; bottom: 16px; right: 16px; background:#0b2149; border:1px solid #1b447d; color:var(--text);
+             border-radius: 12px; padding: 10px 14px; box-shadow: 0 12px 30px var(--shadow); display:none; }
+
+    a.inline { color: var(--accent-2); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">MPLS Alarm Module</div>
+    <div class="pill" title="Backend reachable">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span>Connected</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="grid" aria-label="Alarm actions">
+      <!-- Create Alarm -->
+      <div class="card" id="create-card">
+        <h2>Create Critical Alarm</h2>
+        <p class="sub">Provide details to raise an MPLS alarm. Leave optional fields blank to auto-infer.</p>
+        <form id="create-form">
+          <div class="row">
+            <div>
+              <label for="node">Node (optional)</label>
+              <input id="node" name="node" type="text" placeholder="e.g., gNB_045" />
+            </div>
+            <div>
+              <label for="site">Site ID (optional)</label>
+              <input id="site" name="site" type="text" placeholder="e.g., BLR-12A" />
+            </div>
+          </div>
+          <div class="row">
+            <div>
+              <label for="alarmType">Alarm Type</label>
+              <select id="alarmType" name="alarmType" required>
+                <option value="">Select one…</option>
+                <option>Link Down</option>
+                <option>High Latency</option>
+                <option>Packet Loss</option>
+                <option>QoS Degrade</option>
+              </select>
+            </div>
+            <div>
+              <label for="ip">IP (optional)</label>
+              <input id="ip" name="ip" type="text" placeholder="10.x.x.x will be generated if blank" />
+            </div>
+          </div>
+          <div>
+            <label for="desc">Description</label>
+            <textarea id="desc" name="desc" placeholder="Short description of the incident" required></textarea>
+          </div>
+          <div class="actions">
+            <button class="btn primary" type="submit">Create Alarm</button>
+            <button class="btn ghost" type="reset">Clear</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Clear Alarm -->
+      <div class="card" id="clear-card">
+        <h2>Clear Alarm</h2>
+        <p class="sub">Target an existing MPLS alarm by node/site and clear it.</p>
+        <form id="clear-form">
+          <div class="row">
+            <div>
+              <label for="cnode">Node</label>
+              <input id="cnode" name="node" type="text" placeholder="e.g., gNB_045" required />
+            </div>
+            <div>
+              <label for="csite">Site ID</label>
+              <input id="csite" name="site" type="text" placeholder="e.g., BLR-12A" required />
+            </div>
+          </div>
+          <div class="row">
+            <div>
+              <label for="cid">Alarm ID (optional)</label>
+              <input id="cid" name="alarmId" type="text" placeholder="If known" />
+            </div>
+            <div>
+              <label for="reason">Clear Reason</label>
+              <input id="reason" name="reason" type="text" placeholder="Fix verified / false-positive / maintenance" required />
+            </div>
+          </div>
+          <div class="actions">
+            <button class="btn success" type="submit">Apply Clear</button>
+            <button class="btn ghost" type="reset">Reset</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <div class="footer">© RAN Ops. Dark‑blue UI styled to match your console.</div>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    // Utility: get query params to pre-fill form
+    const params = new URLSearchParams(window.location.search);
+    const prefillKeys = ["node", "site", "ip", "alarmType", "desc"];
+    prefillKeys.forEach(k => {
+      const v = params.get(k);
+      if (!v) return;
+      const el = document.querySelector(`[name="${k}"]`) || document.getElementById(k);
+      if (el) el.value = v;
+    });
+
+    function showToast(msg, kind = "info") {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.style.borderColor = kind === 'error' ? getComputedStyle(document.documentElement).getPropertyValue('--danger') : '#1b447d';
+      t.style.display = 'block';
+      setTimeout(() => { t.style.display = 'none'; }, 2800);
+    }
+
+    // Simulated local actions: replace with real fetch("/api/..."), if needed.
+    document.getElementById('create-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const data = Object.fromEntries(new FormData(e.target).entries());
+      // Basic validation
+      if (!data.alarmType || !data.desc) {
+        showToast('Please provide Alarm Type and Description', 'error');
+        return;
+      }
+      console.log('Create Alarm payload', data);
+      showToast('Alarm created (simulated). Wire to backend when ready.');
+    });
+
+    document.getElementById('clear-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const data = Object.fromEntries(new FormData(e.target).entries());
+      if (!data.node || !data.site || !data.reason) {
+        showToast('Please provide Node, Site and Clear Reason', 'error');
+        return;
+      }
+      console.log('Clear Alarm payload', data);
+      showToast('Alarm cleared (simulated). Wire to backend when ready.');
+    });
+  </script>
+</body>
+</html>

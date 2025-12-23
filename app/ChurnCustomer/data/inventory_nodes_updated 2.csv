@@ -1,0 +1,83 @@
+NodeID,NodeName,NodeType,NECategory,Technology,Vendor,Region,City,SiteID,Latitude,Longitude,ParentNodeID,IP,SWVersion,CommissionDate,NEStatus,MgmtProtocol,OwnerTeam,PlannedMaintenanceFlag
+ND5001,RNW-GNB-001,gNodeB,Access,5G,Nokia,Haryana,Rewari,HR-RNW-001,28.1971,76.623,ND5010,10.50.1.11,Nokia-gNB-23A,2023-05-17,In-service,SNMPv3,RAN Ops,No
+ND5002,RNW-DU-01,DU,Access,5G,Nokia,Haryana,Rewari,HR-RNW-DU01,28.1982,76.6201,ND5010,10.50.1.71,Nokia-DU-23A,2023-05-10,In-service,Netconf,RAN Ops,No
+ND5003,RNW-GNB-002,gNodeB,Access,5G,Nokia,Haryana,Rewari,HR-RNW-002,28.1908,76.6352,ND5010,10.50.1.12,Nokia-gNB-23A,2023-07-28,In-service,SNMPv3,RAN Ops,No
+ND5004,GGN-CU-01,CU,Aggregation,5G,Nokia,Haryana,Gurugram,HR-GGN-CU01,28.4722,77.0401,,10.50.1.70,Nokia-CU-23A,2023-04-30,In-service,Netconf,RAN Ops,No
+ND5005,RNW-GNB-003,gNodeB,Access,5G,Nokia,Haryana,Rewari,HR-RNW-003,28.1752,76.6155,ND5010,10.50.1.13,Nokia-gNB-23A,2024-01-18,In-service,SNMPv3,RAN Ops,No
+ND5006,DEL-UDM-01,UDM,Core,5G,Ericsson,Delhi,New Delhi,DL-UDM-01,28.618,77.2,,10.50.1.15,Core-UDM-3.1,2022-11-05,In-service,Netconf,5G Core,No
+ND5007,DEL-AMF-01,AMF,Core,5G,Ericsson,Delhi,New Delhi,DL-AMF-01,28.6155,77.205,,10.50.1.16,Core-AMF-3.1,2022-10-10,In-service,Netconf,5G Core,No
+ND5008,DEL-SMF-01,SMF,Core,5G,Ericsson,Delhi,New Delhi,DL-SMF-01,28.616,77.2075,,10.50.1.17,Core-SMF-3.1,2022-10-20,In-service,Netconf,5G Core,No
+ND5009,DEL-UPF-01,UPF,Core,5G,Ericsson,Delhi,New Delhi,DL-UPF-01,28.619,77.202,,10.50.1.18,Core-UPF-3.1,2022-10-25,In-service,Netconf,5G Core,No
+ND5010,GGN-RAN-HUB-01,RAN-Hub,Aggregation,5G,Nokia,Haryana,Gurugram,HR-RAN-HUB01,28.4705,77.032,,10.50.1.19,Nokia-RH-23A,2023-04-15,In-service,SNMPv3,RAN Ops,No
+ND5011,GGN-UPF-02,UPF,Core,5G,Ericsson,Haryana,Gurugram,HR-GGN-UPF02,28.469,77.025,,10.50.1.20,Core-UPF-3.1,2023-02-12,In-service,Netconf,5G Core,No
+ND5012,NDL-GNB-010,gNodeB,Access,5G,Nokia,Delhi,New Delhi,DL-GNB-010,28.6205,77.2155,ND5010,10.50.1.21,Nokia-gNB-23A,2023-08-01,In-service,SNMPv3,RAN Ops,No
+ND5020,NEW-UPF-0,UPF,Core,5G,Nokia,Delhi,New Delhi,DE-NEW-0,28.443,76.955,ND5012,10.50.1.96,Nokia-UPF-3.2,2023-02-14,In-service,Netconf,5G Core,No
+ND5021,GUR-gNodeB-1,gNodeB,Access,5G,Nokia,Haryana,Gurugram,HA-GUR-1,28.207,76.924,ND5002,10.50.1.62,Nokia-gNodeB-3.5,2023-11-03,In-service,SNMPv3,RAN Ops,No
+ND5022,GUR-gNodeB-2,gNodeB,Access,5G,Ericsson,Haryana,Gurugram,HA-GUR-2,28.507,77.231,ND5014,10.50.1.84,Ericsson-gNodeB-3.1,2023-05-04,In-service,Netconf,RAN Ops,No
+ND5023,GUR-gNodeB-3,gNodeB,Access,5G,Ericsson,Haryana,Gurugram,HA-GUR-3,28.264,76.846,ND5001,10.50.1.73,Ericsson-gNodeB-3.1,2023-08-25,In-service,SNMPv3,RAN Ops,No
+ND5024,NEW-AMF-4,AMF,Core,5G,Ericsson,Delhi,New Delhi,DE-NEW-4,28.161,77.195,ND5013,10.50.1.52,Ericsson-AMF-3.1,2023-11-11,In-service,Netconf,5G Core,No
+ND5025,GUR-UPF-5,UPF,Core,5G,Nokia,Haryana,Gurugram,HA-GUR-5,28.46,76.893,ND5017,10.50.1.47,Nokia-UPF-3.5,2023-06-03,In-service,SNMPv3,5G Core,No
+ND5026,NEW-DU-6,DU,Core,5G,Nokia,Delhi,New Delhi,DE-NEW-6,28.302,76.619,ND5019,10.50.1.75,Nokia-DU-3.1,2023-07-28,In-service,Netconf,5G Core,No
+ND5027,GUR-gNodeB-7,gNodeB,Access,5G,Ericsson,Haryana,Gurugram,HA-GUR-7,28.107,76.622,ND5004,10.50.1.34,Ericsson-gNodeB-3.1,2023-05-02,In-service,Netconf,RAN Ops,No
+ND5028,GUR-UPF-8,UPF,Core,5G,Nokia,Haryana,Gurugram,HA-GUR-8,28.473,76.958,ND5010,10.50.1.98,Nokia-UPF-3.5,2023-04-12,In-service,Netconf,5G Core,No
+ND5029,NEW-DU-9,DU,Core,5G,Ericsson,Delhi,New Delhi,DE-NEW-9,28.518,77.132,ND5013,10.50.1.59,Ericsson-DU-3.3,2023-03-08,In-service,SNMPv3,5G Core,No
+ND5030,GUR-CU-10,CU,Core,5G,Nokia,Haryana,Gurugram,HA-GUR-10,28.294,77.261,ND5016,10.50.1.94,Nokia-CU-3.2,2023-03-20,In-service,Netconf,5G Core,No
+ND5031,GUR-gNodeB-11,gNodeB,Access,5G,Nokia,Haryana,Gurugram,HA-GUR-11,28.25,76.772,ND5018,10.50.1.34,Nokia-gNodeB-3.5,2023-11-01,In-service,Netconf,RAN Ops,No
+ND5032,NEW-CU-12,CU,Core,5G,Nokia,Delhi,New Delhi,DE-NEW-12,28.386,77.075,ND5014,10.50.1.85,Nokia-CU-3.4,2023-12-21,In-service,SNMPv3,5G Core,No
+ND5033,GUR-AMF-13,AMF,Core,5G,Nokia,Haryana,Gurugram,HA-GUR-13,28.416,76.734,ND5019,10.50.1.28,Nokia-AMF-3.1,2023-02-04,In-service,Netconf,5G Core,No
+ND5034,NEW-AMF-14,AMF,Core,5G,Nokia,Delhi,New Delhi,DE-NEW-14,28.377,76.823,ND5012,10.50.1.93,Nokia-AMF-3.3,2023-07-13,In-service,Netconf,5G Core,No
+ND5035,GUR-AMF-15,AMF,Core,5G,Ericsson,Haryana,Gurugram,HA-GUR-15,28.164,76.988,ND5009,10.50.1.60,Ericsson-AMF-3.2,2023-11-23,In-service,Netconf,5G Core,No
+ND5036,NEW-CU-16,CU,Core,5G,Nokia,Delhi,New Delhi,DE-NEW-16,28.191,76.648,ND5009,10.50.1.93,Nokia-CU-3.4,2023-12-17,In-service,Netconf,5G Core,No
+ND5037,NEW-AMF-17,AMF,Core,5G,Ericsson,Delhi,New Delhi,DE-NEW-17,28.185,76.706,ND5009,10.50.1.31,Ericsson-AMF-3.5,2023-10-13,In-service,SNMPv3,5G Core,No
+ND5038,NEW-UPF-18,UPF,Core,5G,Ericsson,Delhi,New Delhi,DE-NEW-18,28.195,76.831,ND5011,10.50.1.77,Ericsson-UPF-3.3,2023-11-09,In-service,SNMPv3,5G Core,No
+ND5039,NEW-UPF-19,UPF,Core,5G,Nokia,Delhi,New Delhi,DE-NEW-19,28.609,77.244,ND5018,10.50.1.44,Nokia-UPF-3.2,2023-10-16,In-service,Netconf,5G Core,No
+ND5040,NEW-AMF-20,AMF,Core,5G,Nokia,Delhi,New Delhi,DE-NEW-20,28.46,76.959,ND5019,10.50.1.49,Nokia-AMF-3.3,2023-12-16,In-service,Netconf,5G Core,No
+ND5041,GUR-UPF-21,UPF,Core,5G,Ericsson,Haryana,Gurugram,HA-GUR-21,28.388,76.628,ND5006,10.50.1.31,Ericsson-UPF-3.4,2023-03-19,In-service,SNMPv3,5G Core,No
+ND5042,NEW-AMF-22,AMF,Core,5G,Ericsson,Delhi,New Delhi,DE-NEW-22,28.607,77.067,ND5018,10.50.1.26,Ericsson-AMF-3.5,2023-01-22,In-service,Netconf,5G Core,No
+ND5043,GUR-AMF-23,AMF,Core,5G,Ericsson,Haryana,Gurugram,HA-GUR-23,28.477,76.667,ND5019,10.50.1.54,Ericsson-AMF-3.2,2023-04-07,In-service,Netconf,5G Core,No
+ND5044,GUR-UPF-24,UPF,Core,5G,Nokia,Haryana,Gurugram,HA-GUR-24,28.619,76.838,ND5006,10.50.1.77,Nokia-UPF-3.2,2023-02-14,In-service,SNMPv3,5G Core,No
+ND5045,GUR-gNodeB-25,gNodeB,Access,5G,Ericsson,Haryana,Gurugram,HA-GUR-25,28.545,77.129,ND5005,10.50.1.71,Ericsson-gNodeB-3.5,2023-03-20,In-service,Netconf,RAN Ops,No
+ND5046,GUR-DU-26,DU,Core,5G,Nokia,Haryana,Gurugram,HA-GUR-26,28.16,76.849,ND5008,10.50.1.96,Nokia-DU-3.4,2023-03-02,In-service,Netconf,5G Core,No
+ND5047,NEW-CU-27,CU,Core,5G,Nokia,Delhi,New Delhi,DE-NEW-27,28.103,77.146,ND5015,10.50.1.65,Nokia-CU-3.3,2023-09-26,In-service,SNMPv3,5G Core,No
+ND5048,GUR-DU-28,DU,Core,5G,Nokia,Haryana,Gurugram,HA-GUR-28,28.505,77.034,ND5015,10.50.1.74,Nokia-DU-3.5,2023-02-23,In-service,SNMPv3,5G Core,No
+ND5049,NEW-AMF-29,AMF,Core,5G,Ericsson,Delhi,New Delhi,DE-NEW-29,28.172,76.897,ND5017,10.50.1.59,Ericsson-AMF-3.4,2023-09-19,In-service,Netconf,5G Core,No
+ND5050,NEW-SMF-30,SMF,Core,5G,Ericsson,Delhi,New Delhi,DE-NEW-30,28.224,76.884,ND5009,10.50.1.72,Ericsson-SMF-3.4,2023-08-19,In-service,SNMPv3,5G Core,No
+ND5051,GUR-UPF-31,UPF,Core,5G,Nokia,Haryana,Gurugram,HA-GUR-31,28.326,76.686,ND5004,10.50.1.56,Nokia-UPF-3.1,2023-12-21,In-service,Netconf,5G Core,No
+ND5052,GUR-DU-32,DU,Core,5G,Ericsson,Haryana,Gurugram,HA-GUR-32,28.527,76.857,ND5013,10.50.1.61,Ericsson-DU-3.5,2023-12-02,In-service,SNMPv3,5G Core,No
+ND5053,GUR-DU-33,DU,Core,5G,Nokia,Haryana,Gurugram,HA-GUR-33,28.56,76.951,ND5013,10.50.1.70,Nokia-DU-3.5,2023-04-17,In-service,Netconf,5G Core,No
+ND5054,NEW-AMF-34,AMF,Core,5G,Ericsson,Delhi,New Delhi,DE-NEW-34,28.559,76.99,ND5015,10.50.1.70,Ericsson-AMF-3.3,2023-06-02,In-service,SNMPv3,5G Core,No
+ND5055,NEW-SMF-35,SMF,Core,5G,Ericsson,Delhi,New Delhi,DE-NEW-35,28.373,76.968,ND5012,10.50.1.37,Ericsson-SMF-3.3,2023-08-14,In-service,SNMPv3,5G Core,No
+ND5056,NEW-DU-36,DU,Core,5G,Ericsson,Delhi,New Delhi,DE-NEW-36,28.114,76.662,ND5005,10.50.1.48,Ericsson-DU-3.1,2023-10-09,In-service,SNMPv3,5G Core,No
+ND5057,GUR-CU-37,CU,Core,5G,Nokia,Haryana,Gurugram,HA-GUR-37,28.538,77.199,ND5017,10.50.1.59,Nokia-CU-3.5,2023-06-28,In-service,Netconf,5G Core,No
+ND5058,NEW-DU-38,DU,Core,5G,Nokia,Delhi,New Delhi,DE-NEW-38,28.388,76.778,ND5012,10.50.1.64,Nokia-DU-3.2,2023-04-24,In-service,Netconf,5G Core,No
+ND5059,GUR-AMF-39,AMF,Core,5G,Ericsson,Haryana,Gurugram,HA-GUR-39,28.676,76.957,ND5007,10.50.1.52,Ericsson-AMF-3.1,2023-09-06,In-service,Netconf,5G Core,No
+ND5060,GUR-UPF-40,UPF,Core,5G,Ericsson,Haryana,Gurugram,HA-GUR-40,28.643,76.612,ND5004,10.50.1.66,Ericsson-UPF-3.2,2023-02-20,In-service,SNMPv3,5G Core,No
+ND5061,GUR-AMF-41,AMF,Core,5G,Nokia,Haryana,Gurugram,HA-GUR-41,28.271,77.081,ND5014,10.50.1.80,Nokia-AMF-3.2,2023-11-22,In-service,SNMPv3,5G Core,No
+ND5062,NEW-DU-42,DU,Core,5G,Nokia,Delhi,New Delhi,DE-NEW-42,28.694,76.72,ND5001,10.50.1.51,Nokia-DU-3.1,2023-08-05,In-service,Netconf,5G Core,No
+ND5063,GUR-gNodeB-43,gNodeB,Access,5G,Ericsson,Haryana,Gurugram,HA-GUR-43,28.318,77.135,ND5005,10.50.1.92,Ericsson-gNodeB-3.5,2023-06-03,In-service,SNMPv3,RAN Ops,No
+ND5064,GUR-CU-44,CU,Core,5G,Ericsson,Haryana,Gurugram,HA-GUR-44,28.503,77.131,ND5020,10.50.1.38,Ericsson-CU-3.4,2023-01-05,In-service,Netconf,5G Core,No
+ND5065,GUR-SMF-45,SMF,Core,5G,Nokia,Haryana,Gurugram,HA-GUR-45,28.144,77.069,ND5006,10.50.1.95,Nokia-SMF-3.4,2023-08-06,In-service,Netconf,5G Core,No
+ND5066,GUR-DU-46,DU,Core,5G,Ericsson,Haryana,Gurugram,HA-GUR-46,28.238,76.727,ND5020,10.50.1.69,Ericsson-DU-3.3,2023-12-10,In-service,Netconf,5G Core,No
+ND5067,NEW-gNodeB-47,gNodeB,Access,5G,Ericsson,Delhi,New Delhi,DE-NEW-47,28.484,76.821,ND5006,10.50.1.50,Ericsson-gNodeB-3.3,2023-04-05,In-service,SNMPv3,RAN Ops,No
+ND5068,GUR-UPF-48,UPF,Core,5G,Nokia,Haryana,Gurugram,HA-GUR-48,28.422,77.115,ND5019,10.50.1.95,Nokia-UPF-3.3,2023-07-11,In-service,Netconf,5G Core,No
+ND5069,NEW-DU-49,DU,Core,5G,Nokia,Delhi,New Delhi,DE-NEW-49,28.197,76.82,ND5001,10.50.1.44,Nokia-DU-3.3,2023-12-01,In-service,Netconf,5G Core,No
+ND5070,GUR-CU-50,CU,Core,5G,Nokia,Haryana,Gurugram,HA-GUR-50,28.695,76.975,ND5011,10.50.1.62,Nokia-CU-3.3,2023-12-01,In-service,Netconf,5G Core,No
+ND5071,GUR-UPF-51,UPF,Core,5G,Nokia,Haryana,Gurugram,HA-GUR-51,28.326,77.123,ND5012,10.50.1.88,Nokia-UPF-3.5,2023-09-13,In-service,SNMPv3,5G Core,No
+ND5072,GUR-UPF-52,UPF,Core,5G,Nokia,Haryana,Gurugram,HA-GUR-52,28.392,77.107,ND5008,10.50.1.25,Nokia-UPF-3.1,2023-12-25,In-service,Netconf,5G Core,No
+ND5073,NEW-SMF-53,SMF,Core,5G,Nokia,Delhi,New Delhi,DE-NEW-53,28.698,77.254,ND5004,10.50.1.84,Nokia-SMF-3.5,2023-10-13,In-service,Netconf,5G Core,No
+ND5074,GUR-UPF-54,UPF,Core,5G,Ericsson,Haryana,Gurugram,HA-GUR-54,28.594,76.723,ND5017,10.50.1.38,Ericsson-UPF-3.2,2023-01-12,In-service,Netconf,5G Core,No
+ND5075,NEW-CU-55,CU,Core,5G,Nokia,Delhi,New Delhi,DE-NEW-55,28.29,76.752,ND5009,10.50.1.22,Nokia-CU-3.1,2023-10-07,In-service,SNMPv3,5G Core,No
+ND5076,GUR-gNodeB-56,gNodeB,Access,5G,Ericsson,Haryana,Gurugram,HA-GUR-56,28.48,77.059,ND5007,10.50.1.35,Ericsson-gNodeB-3.2,2023-05-05,In-service,Netconf,RAN Ops,No
+ND5077,GUR-UPF-57,UPF,Core,5G,Nokia,Haryana,Gurugram,HA-GUR-57,28.379,76.922,ND5010,10.50.1.30,Nokia-UPF-3.1,2023-10-22,In-service,SNMPv3,5G Core,No
+ND5078,NEW-CU-58,CU,Core,5G,Ericsson,Delhi,New Delhi,DE-NEW-58,28.593,76.936,ND5008,10.50.1.35,Ericsson-CU-3.3,2023-10-02,In-service,Netconf,5G Core,No
+ND5079,GUR-CU-59,CU,Core,5G,Ericsson,Haryana,Gurugram,HA-GUR-59,28.126,76.931,ND5016,10.50.1.26,Ericsson-CU-3.3,2023-10-05,In-service,SNMPv3,5G Core,No
+ND5080,NEW-UPF-60,UPF,Core,5G,Ericsson,Delhi,New Delhi,DE-NEW-60,28.331,76.984,ND5010,10.50.1.79,Ericsson-UPF-3.3,2023-10-12,In-service,SNMPv3,5G Core,No
+ND5081,NEW-SMF-61,SMF,Core,5G,Ericsson,Delhi,New Delhi,DE-NEW-61,28.346,77.098,ND5007,10.50.1.74,Ericsson-SMF-3.3,2023-09-14,In-service,Netconf,5G Core,No
+ND5082,NEW-SMF-62,SMF,Core,5G,Ericsson,Delhi,New Delhi,DE-NEW-62,28.519,76.939,ND5016,10.50.1.62,Ericsson-SMF-3.3,2023-01-26,In-service,Netconf,5G Core,No
+ND5083,NEW-UPF-63,UPF,Core,5G,Nokia,Delhi,New Delhi,DE-NEW-63,28.425,76.803,ND5007,10.50.1.47,Nokia-UPF-3.2,2023-12-04,In-service,Netconf,5G Core,No
+ND5084,GUR-CU-64,CU,Core,5G,Nokia,Haryana,Gurugram,HA-GUR-64,28.134,76.878,ND5010,10.50.1.87,Nokia-CU-3.4,2023-04-24,In-service,SNMPv3,5G Core,No
+ND5085,NEW-UPF-65,UPF,Core,5G,Ericsson,Delhi,New Delhi,DE-NEW-65,28.387,76.934,ND5002,10.50.1.75,Ericsson-UPF-3.5,2023-11-18,In-service,Netconf,5G Core,No
+ND5086,NEW-CU-66,CU,Core,5G,Nokia,Delhi,New Delhi,DE-NEW-66,28.139,76.669,ND5017,10.50.1.68,Nokia-CU-3.4,2023-09-01,In-service,Netconf,5G Core,No
+ND5087,GUR-CU-67,CU,Core,5G,Nokia,Haryana,Gurugram,HA-GUR-67,28.275,77.043,ND5007,10.50.1.84,Nokia-CU-3.5,2023-02-28,In-service,Netconf,5G Core,No
+ND5088,GUR-DU-68,DU,Core,5G,Ericsson,Haryana,Gurugram,HA-GUR-68,28.42,77.228,ND5018,10.50.1.94,Ericsson-DU-3.1,2023-06-10,In-service,SNMPv3,5G Core,No
+ND5089,GUR-AMF-69,AMF,Core,5G,Nokia,Haryana,Gurugram,HA-GUR-69,28.678,77.035,ND5018,10.50.1.33,Nokia-AMF-3.5,2023-06-07,In-service,Netconf,5G Core,No

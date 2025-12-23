@@ -1,0 +1,79 @@
+FaultID,NodeID,AlarmCode,AlarmText,Severity,EventType,StartTime,EndTime,DurationMin,ClearType,ProbableCause,Impact,CorrelationID,TicketID
+FLT5G001,ND5001,NR_CELL_DOWN,NR cell down,Critical,CommLoss,2025-08-12 05:12:00,2025-08-12 06:03:00,51,Manual,Power outage,Cell outage,CORR001,TK5G001
+FLT5G002,ND5003,OVER_TEMPERATURE,High temperature detected,Major,HardwareFailure,2025-08-13 13:48:00,2025-08-13 14:20:00,32,Manual,AC failure,Auto-throttle,CORR002,TK5G002
+FLT5G003,ND5002,FRONTHAUL_LAT_HIGH,Fronthaul latency high,Major,QualityDegrade,2025-08-13 09:10:00,2025-08-13 09:40:00,30,Manual,Optics degrade,NR throughput drop,CORR003,TK5G003
+FLT5G004,ND5004,SW_PROCESS_FAIL,CU process failure,Critical,SoftwareFailure,2025-08-11 03:15:00,2025-08-11 04:02:00,47,Manual,Software bug,NR service impact,CORR004,TK5G004
+FLT5G005,ND5007,SBI_IF_FAILURE,Service-based interface failure,Major,CommLoss,2025-08-13 11:05:00,2025-08-13 11:40:00,35,Manual,Interface restart,Registration failures,CORR005,TK5G005
+FLT5G006,ND5009,UPF_PACKET_DROP,Excessive packet drop,Critical,QualityDegrade,2025-08-12 22:15:00,2025-08-12 22:50:00,35,Manual,Line card fault,Session drops,CORR006,TK5G006
+FLT5G007,ND5011,CPU_HIGH,UPF CPU utilization high,Major,PerformanceDegrade,2025-08-14 08:00:00,2025-08-14 08:30:00,30,Auto,Traffic spike,Potential delay,CORR007,TK5G007
+FLT5G008,ND5012,RRC_FAIL,High RRC setup failure rate,Major,QualityDegrade,2025-08-14 07:10:00,2025-08-14 07:45:00,35,Manual,Interference,Access failures,CORR008,TK5G008
+FLT5G100,ND5007,RRC_FAIL,High RRC setup failure rate,Critical,SoftwareFailure,2025-08-11 04:51:00,2025-08-11 05:47:00,56,Auto,Software bug,Auto-throttle,CORR100,TK5G100
+FLT5G101,ND5020,UPF_PACKET_DROP,Excessive packet drop,Major,CommLoss,2025-08-11 23:44:00,2025-08-12 00:35:00,51,Manual,Software bug,Access failures,CORR101,TK5G101
+FLT5G102,ND5008,CPU_HIGH,UPF CPU utilization high,Major,QualityDegrade,2025-08-13 13:19:00,2025-08-13 13:55:00,36,Auto,Line card fault,Potential delay,CORR102,TK5G102
+FLT5G103,ND5001,UPF_PACKET_DROP,Excessive packet drop,Major,QualityDegrade,2025-08-14 22:43:00,2025-08-14 23:27:00,44,Auto,Interface restart,NR service impact,CORR103,TK5G103
+FLT5G104,ND5005,SBI_IF_FAILURE,Service-based interface failure,Major,PerformanceDegrade,2025-08-11 10:17:00,2025-08-11 10:53:00,36,Auto,Optics degrade,NR service impact,CORR104,TK5G104
+FLT5G105,ND5013,NR_CELL_DOWN,NR cell down,Major,HardwareFailure,2025-08-10 17:00:00,2025-08-10 17:51:00,51,Auto,Interface restart,Access failures,CORR105,TK5G105
+FLT5G106,ND5012,SW_PROCESS_FAIL,CU process failure,Major,CommLoss,2025-08-14 01:23:00,2025-08-14 02:08:00,45,Manual,Power outage,Auto-throttle,CORR106,TK5G106
+FLT5G107,ND5005,SW_PROCESS_FAIL,CU process failure,Critical,HardwareFailure,2025-08-13 16:15:00,2025-08-13 16:59:00,44,Manual,AC failure,NR service impact,CORR107,TK5G107
+FLT5G108,ND5020,NR_CELL_DOWN,NR cell down,Major,CommLoss,2025-08-11 01:07:00,2025-08-11 01:58:00,51,Auto,Line card fault,Potential delay,CORR108,TK5G108
+FLT5G109,ND5018,OVER_TEMPERATURE,High temperature detected,Critical,SoftwareFailure,2025-08-14 08:47:00,2025-08-14 09:27:00,40,Auto,Power outage,Cell outage,CORR109,TK5G109
+FLT5G110,ND5018,UPF_PACKET_DROP,Excessive packet drop,Critical,QualityDegrade,2025-08-12 08:51:00,2025-08-12 09:32:00,41,Auto,Interference,Access failures,CORR110,TK5G110
+FLT5G111,ND5018,RRC_FAIL,High RRC setup failure rate,Major,CommLoss,2025-08-12 09:57:00,2025-08-12 10:54:00,57,Auto,Interference,Registration failures,CORR111,TK5G111
+FLT5G112,ND5013,CPU_HIGH,UPF CPU utilization high,Critical,CommLoss,2025-08-10 02:13:00,2025-08-10 03:05:00,52,Auto,Traffic spike,Access failures,CORR112,TK5G112
+FLT5G113,ND5003,NR_CELL_DOWN,NR cell down,Major,SoftwareFailure,2025-08-11 12:25:00,2025-08-11 13:10:00,45,Manual,AC failure,Cell outage,CORR113,TK5G113
+FLT5G114,ND5001,UPF_PACKET_DROP,Excessive packet drop,Critical,HardwareFailure,2025-08-14 01:00:00,2025-08-14 01:34:00,34,Auto,Optics degrade,NR throughput drop,CORR114,TK5G114
+FLT5G115,ND5019,FRONTHAUL_LAT_HIGH,Fronthaul latency high,Critical,SoftwareFailure,2025-08-11 12:03:00,2025-08-11 13:03:00,60,Manual,Line card fault,Potential delay,CORR115,TK5G115
+FLT5G116,ND5017,UPF_PACKET_DROP,Excessive packet drop,Major,HardwareFailure,2025-08-12 03:27:00,2025-08-12 04:10:00,43,Manual,Optics degrade,Access failures,CORR116,TK5G116
+FLT5G117,ND5006,FRONTHAUL_LAT_HIGH,Fronthaul latency high,Major,HardwareFailure,2025-08-10 17:12:00,2025-08-10 18:03:00,51,Auto,Interface restart,Potential delay,CORR117,TK5G117
+FLT5G118,ND5008,RRC_FAIL,High RRC setup failure rate,Critical,PerformanceDegrade,2025-08-13 01:42:00,2025-08-13 02:38:00,56,Manual,Traffic spike,Access failures,CORR118,TK5G118
+FLT5G119,ND5020,UPF_PACKET_DROP,Excessive packet drop,Major,QualityDegrade,2025-08-10 01:57:00,2025-08-10 02:48:00,51,Manual,Traffic spike,Access failures,CORR119,TK5G119
+FLT5G120,ND5003,RRC_FAIL,High RRC setup failure rate,Major,CommLoss,2025-08-12 19:32:00,2025-08-12 20:19:00,47,Auto,Traffic spike,Session drops,CORR120,TK5G120
+FLT5G121,ND5009,UPF_PACKET_DROP,Excessive packet drop,Critical,CommLoss,2025-08-13 19:20:00,2025-08-13 20:13:00,53,Manual,Traffic spike,Auto-throttle,CORR121,TK5G121
+FLT5G122,ND5009,RRC_FAIL,High RRC setup failure rate,Major,CommLoss,2025-08-11 06:08:00,2025-08-11 07:07:00,59,Auto,Interface restart,Session drops,CORR122,TK5G122
+FLT5G123,ND5020,SBI_IF_FAILURE,Service-based interface failure,Major,QualityDegrade,2025-08-12 17:17:00,2025-08-12 17:56:00,39,Auto,Software bug,Session drops,CORR123,TK5G123
+FLT5G124,ND5008,NR_CELL_DOWN,NR cell down,Major,QualityDegrade,2025-08-11 08:00:00,2025-08-11 08:55:00,55,Auto,Traffic spike,Registration failures,CORR124,TK5G124
+FLT5G125,ND5006,FRONTHAUL_LAT_HIGH,Fronthaul latency high,Major,QualityDegrade,2025-08-13 16:16:00,2025-08-13 17:06:00,50,Auto,AC failure,Potential delay,CORR125,TK5G125
+FLT5G126,ND5019,SW_PROCESS_FAIL,CU process failure,Major,PerformanceDegrade,2025-08-11 16:06:00,2025-08-11 17:01:00,55,Manual,Interference,Access failures,CORR126,TK5G126
+FLT5G127,ND5006,NR_CELL_DOWN,NR cell down,Major,SoftwareFailure,2025-08-14 12:14:00,2025-08-14 12:58:00,44,Manual,Interface restart,Access failures,CORR127,TK5G127
+FLT5G128,ND5009,SBI_IF_FAILURE,Service-based interface failure,Major,SoftwareFailure,2025-08-11 00:01:00,2025-08-11 00:59:00,58,Manual,Optics degrade,Potential delay,CORR128,TK5G128
+FLT5G129,ND5010,OVER_TEMPERATURE,High temperature detected,Major,CommLoss,2025-08-12 20:16:00,2025-08-12 20:56:00,40,Manual,AC failure,NR throughput drop,CORR129,TK5G129
+FLT5G130,ND5006,FRONTHAUL_LAT_HIGH,Fronthaul latency high,Major,SoftwareFailure,2025-08-12 04:46:00,2025-08-12 05:24:00,38,Auto,Optics degrade,Auto-throttle,CORR130,TK5G130
+FLT5G131,ND5013,SBI_IF_FAILURE,Service-based interface failure,Major,HardwareFailure,2025-08-14 07:13:00,2025-08-14 07:55:00,42,Manual,Interference,Registration failures,CORR131,TK5G131
+FLT5G132,ND5009,SW_PROCESS_FAIL,CU process failure,Critical,CommLoss,2025-08-14 11:16:00,2025-08-14 12:08:00,52,Auto,Optics degrade,Access failures,CORR132,TK5G132
+FLT5G133,ND5015,CPU_HIGH,UPF CPU utilization high,Major,PerformanceDegrade,2025-08-13 07:27:00,2025-08-13 07:57:00,30,Auto,Software bug,Session drops,CORR133,TK5G133
+FLT5G134,ND5009,SBI_IF_FAILURE,Service-based interface failure,Critical,CommLoss,2025-08-10 17:16:00,2025-08-10 17:55:00,39,Auto,Line card fault,NR service impact,CORR134,TK5G134
+FLT5G135,ND5001,FRONTHAUL_LAT_HIGH,Fronthaul latency high,Critical,HardwareFailure,2025-08-13 21:29:00,2025-08-13 22:04:00,35,Manual,Traffic spike,Cell outage,CORR135,TK5G135
+FLT5G136,ND5010,CPU_HIGH,UPF CPU utilization high,Critical,QualityDegrade,2025-08-14 00:44:00,2025-08-14 01:36:00,52,Auto,Interface restart,Cell outage,CORR136,TK5G136
+FLT5G137,ND5011,UPF_PACKET_DROP,Excessive packet drop,Major,CommLoss,2025-08-13 14:03:00,2025-08-13 14:45:00,42,Auto,Software bug,Auto-throttle,CORR137,TK5G137
+FLT5G138,ND5009,CPU_HIGH,UPF CPU utilization high,Critical,QualityDegrade,2025-08-11 05:35:00,2025-08-11 06:08:00,33,Auto,Line card fault,Access failures,CORR138,TK5G138
+FLT5G139,ND5018,UPF_PACKET_DROP,Excessive packet drop,Major,CommLoss,2025-08-11 02:04:00,2025-08-11 02:46:00,42,Auto,Software bug,NR service impact,CORR139,TK5G139
+FLT5G140,ND5009,NR_CELL_DOWN,NR cell down,Major,CommLoss,2025-08-12 20:49:00,2025-08-12 21:36:00,47,Auto,Interference,Session drops,CORR140,TK5G140
+FLT5G141,ND5012,SBI_IF_FAILURE,Service-based interface failure,Critical,HardwareFailure,2025-08-13 01:58:00,2025-08-13 02:55:00,57,Manual,AC failure,Registration failures,CORR141,TK5G141
+FLT5G142,ND5019,OVER_TEMPERATURE,High temperature detected,Critical,QualityDegrade,2025-08-14 13:50:00,2025-08-14 14:48:00,58,Auto,Traffic spike,Cell outage,CORR142,TK5G142
+FLT5G143,ND5005,UPF_PACKET_DROP,Excessive packet drop,Critical,SoftwareFailure,2025-08-12 17:28:00,2025-08-12 18:01:00,33,Manual,Interference,Potential delay,CORR143,TK5G143
+FLT5G144,ND5010,UPF_PACKET_DROP,Excessive packet drop,Critical,HardwareFailure,2025-08-13 21:30:00,2025-08-13 22:22:00,52,Auto,Traffic spike,NR service impact,CORR144,TK5G144
+FLT5G145,ND5003,CPU_HIGH,UPF CPU utilization high,Major,SoftwareFailure,2025-08-11 19:48:00,2025-08-11 20:43:00,55,Manual,Interference,Potential delay,CORR145,TK5G145
+FLT5G146,ND5013,UPF_PACKET_DROP,Excessive packet drop,Critical,HardwareFailure,2025-08-11 12:11:00,2025-08-11 12:52:00,41,Manual,Interference,Session drops,CORR146,TK5G146
+FLT5G147,ND5006,FRONTHAUL_LAT_HIGH,Fronthaul latency high,Major,PerformanceDegrade,2025-08-13 06:25:00,2025-08-13 07:19:00,54,Manual,Interface restart,NR throughput drop,CORR147,TK5G147
+FLT5G148,ND5001,FRONTHAUL_LAT_HIGH,Fronthaul latency high,Major,CommLoss,2025-08-11 15:36:00,2025-08-11 16:21:00,45,Manual,Traffic spike,NR service impact,CORR148,TK5G148
+FLT5G149,ND5009,SBI_IF_FAILURE,Service-based interface failure,Critical,PerformanceDegrade,2025-08-10 00:45:00,2025-08-10 01:39:00,54,Manual,Software bug,Potential delay,CORR149,TK5G149
+FLT5G150,ND5015,OVER_TEMPERATURE,High temperature detected,Major,HardwareFailure,2025-08-14 13:41:00,2025-08-14 14:24:00,43,Auto,Line card fault,Potential delay,CORR150,TK5G150
+FLT5G151,ND5016,OVER_TEMPERATURE,High temperature detected,Critical,QualityDegrade,2025-08-12 08:05:00,2025-08-12 08:43:00,38,Auto,Power outage,Access failures,CORR151,TK5G151
+FLT5G152,ND5016,SBI_IF_FAILURE,Service-based interface failure,Critical,SoftwareFailure,2025-08-10 16:25:00,2025-08-10 17:17:00,52,Manual,AC failure,Access failures,CORR152,TK5G152
+FLT5G153,ND5006,FRONTHAUL_LAT_HIGH,Fronthaul latency high,Critical,QualityDegrade,2025-08-14 02:51:00,2025-08-14 03:38:00,47,Auto,Power outage,Auto-throttle,CORR153,TK5G153
+FLT5G154,ND5008,NR_CELL_DOWN,NR cell down,Critical,PerformanceDegrade,2025-08-14 14:58:00,2025-08-14 15:31:00,33,Auto,Interface restart,Registration failures,CORR154,TK5G154
+FLT5G155,ND5003,UPF_PACKET_DROP,Excessive packet drop,Major,HardwareFailure,2025-08-12 05:49:00,2025-08-12 06:48:00,59,Auto,AC failure,Potential delay,CORR155,TK5G155
+FLT5G156,ND5002,SW_PROCESS_FAIL,CU process failure,Major,SoftwareFailure,2025-08-12 09:22:00,2025-08-12 10:12:00,50,Auto,Optics degrade,Auto-throttle,CORR156,TK5G156
+FLT5G157,ND5018,NR_CELL_DOWN,NR cell down,Critical,SoftwareFailure,2025-08-11 06:35:00,2025-08-11 07:31:00,56,Manual,Interface restart,Cell outage,CORR157,TK5G157
+FLT5G158,ND5008,NR_CELL_DOWN,NR cell down,Major,PerformanceDegrade,2025-08-10 20:21:00,2025-08-10 21:01:00,40,Auto,Interference,Auto-throttle,CORR158,TK5G158
+FLT5G159,ND5016,CPU_HIGH,UPF CPU utilization high,Critical,QualityDegrade,2025-08-13 23:52:00,2025-08-14 00:38:00,46,Auto,Power outage,Access failures,CORR159,TK5G159
+FLT5G160,ND5016,SW_PROCESS_FAIL,CU process failure,Major,CommLoss,2025-08-11 08:34:00,2025-08-11 09:27:00,53,Auto,Interference,NR throughput drop,CORR160,TK5G160
+FLT5G161,ND5012,UPF_PACKET_DROP,Excessive packet drop,Critical,QualityDegrade,2025-08-13 21:36:00,2025-08-13 22:21:00,45,Auto,AC failure,Registration failures,CORR161,TK5G161
+FLT5G162,ND5001,SBI_IF_FAILURE,Service-based interface failure,Critical,PerformanceDegrade,2025-08-11 14:01:00,2025-08-11 14:47:00,46,Auto,Line card fault,Cell outage,CORR162,TK5G162
+FLT5G163,ND5019,OVER_TEMPERATURE,High temperature detected,Critical,QualityDegrade,2025-08-10 00:03:00,2025-08-10 01:03:00,60,Manual,AC failure,NR throughput drop,CORR163,TK5G163
+FLT5G164,ND5006,RRC_FAIL,High RRC setup failure rate,Critical,SoftwareFailure,2025-08-12 02:23:00,2025-08-12 03:09:00,46,Auto,Interface restart,Session drops,CORR164,TK5G164
+FLT5G165,ND5007,OVER_TEMPERATURE,High temperature detected,Critical,PerformanceDegrade,2025-08-11 00:00:00,2025-08-11 00:45:00,45,Manual,AC failure,Access failures,CORR165,TK5G165
+FLT5G166,ND5005,SBI_IF_FAILURE,Service-based interface failure,Critical,PerformanceDegrade,2025-08-12 23:11:00,2025-08-13 00:07:00,56,Manual,Line card fault,NR service impact,CORR166,TK5G166
+FLT5G167,ND5012,FRONTHAUL_LAT_HIGH,Fronthaul latency high,Major,SoftwareFailure,2025-08-14 11:26:00,2025-08-14 12:08:00,42,Manual,Software bug,Session drops,CORR167,TK5G167
+FLT5G168,ND5016,OVER_TEMPERATURE,High temperature detected,Major,SoftwareFailure,2025-08-14 18:22:00,2025-08-14 19:00:00,38,Manual,Interference,Registration failures,CORR168,TK5G168
+FLT5G169,ND5012,CPU_HIGH,UPF CPU utilization high,Critical,HardwareFailure,2025-08-11 14:43:00,2025-08-11 15:42:00,59,Manual,Line card fault,Potential delay,CORR169,TK5G169

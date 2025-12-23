@@ -1,0 +1,39 @@
+INFO:     Started server process [79661]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:9320 (Press CTRL+C to quit)
+[startup] PERF_CSV_PATH   = /home/ec2-user/AgenticOSS/app/backend/api/data/ran_network_performance.csv (exists=True)
+[startup] ALARMS_CSV_PATH = /home/ec2-user/AgenticOSS/app/backend/api/data/ran_network_alarms.csv (exists=True)
+INFO:     106.215.179.218:14379 - "GET /health HTTP/1.1" 200 OK
+INFO:     106.215.179.218:11582 - "GET /thresholds HTTP/1.1" 200 OK
+INFO:     106.215.179.218:11441 - "GET /healthy-nodes HTTP/1.1" 200 OK
+INFO:     1.187.236.24:57156 - "GET /health HTTP/1.1" 200 OK
+INFO:     1.187.236.24:57183 - "GET /thresholds HTTP/1.1" 200 OK
+INFO:     1.187.236.24:57169 - "GET /healthy-nodes HTTP/1.1" 200 OK
+INFO:     1.187.236.24:57163 - "GET /health HTTP/1.1" 200 OK
+INFO:     1.187.236.24:57148 - "GET /thresholds HTTP/1.1" 200 OK
+INFO:     1.187.236.24:57153 - "GET /healthy-nodes HTTP/1.1" 200 OK
+INFO:     106.215.179.218:11776 - "GET /health HTTP/1.1" 200 OK
+INFO:     106.215.179.218:23769 - "GET /thresholds HTTP/1.1" 200 OK
+INFO:     106.215.179.218:7347 - "GET /healthy-nodes HTTP/1.1" 200 OK
+INFO:     106.215.179.218:17745 - "GET /health HTTP/1.1" 200 OK
+INFO:     106.215.179.218:5472 - "GET /thresholds HTTP/1.1" 200 OK
+INFO:     106.215.179.218:9204 - "GET /healthy-nodes HTTP/1.1" 200 OK
+INFO:     106.215.179.218:12888 - "OPTIONS /degrade-latency HTTP/1.1" 200 OK
+INFO:     106.215.179.218:12888 - "POST /degrade-latency HTTP/1.1" 200 OK
+INFO:     106.215.179.218:12888 - "GET /healthy-nodes HTTP/1.1" 200 OK
+INFO:     Started server process [97074]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:9320 (Press CTRL+C to quit)
+[startup] PERF_CSV_PATH   = /home/ec2-user/AgenticOSS/app/backend/data/ran_network_performance.csv (exists=True)
+[startup] ALARMS_CSV_PATH = /home/ec2-user/AgenticOSS/app/backend/data/ran_network_alarms.csv (exists=True)
+INFO:     106.215.179.218:19887 - "GET /health HTTP/1.1" 200 OK
+INFO:     106.215.179.218:19909 - "GET /thresholds HTTP/1.1" 200 OK
+INFO:     106.215.179.218:12677 - "GET /healthy-nodes HTTP/1.1" 200 OK
+INFO:     106.215.179.218:8394 - "GET /health HTTP/1.1" 200 OK
+INFO:     106.215.179.218:19698 - "GET /thresholds HTTP/1.1" 200 OK
+INFO:     106.215.179.218:21105 - "GET /healthy-nodes HTTP/1.1" 200 OK
+INFO:     1.187.224.224:4336 - "GET /health HTTP/1.1" 200 OK
+INFO:     1.187.224.224:4335 - "GET /thresholds HTTP/1.1" 200 OK
+INFO:     1.187.224.224:4347 - "GET /healthy-nodes HTTP/1.1" 200 OK

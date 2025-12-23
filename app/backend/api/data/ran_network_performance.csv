@@ -1,0 +1,3 @@
+Network_Element,Site_ID,Throughput_Mbps,Latency_ms,Call_Drop_Rate_%,Handover_Success_Rate_%,PRB_Utilization_%,RRC_Connection_Attempts,Successful_RRC_Connections
+eNodeB_181,Site_42,145.3,45.5,0.9,97.2,68.4,1200,1130
+eNodeB_182,Site_43,120.0,95.00,1.1,96.0,70.0,980,900

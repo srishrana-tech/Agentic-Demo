@@ -1,0 +1,92 @@
+###############################################################################
+# OS / Editor junk
+###############################################################################
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+*.bak
+*.orig
+
+###############################################################################
+# Global logs & secrets
+###############################################################################
+*.log
+logs/
+.env
+.env.*
+!.env.example
+
+###############################################################################
+# Frontend (Node/React/Vite/Next)
+###############################################################################
+# node_modules explicitly for frontend
+/app/frontend/node_modules/
+/app/frontend/.npm/
+/app/frontend/.pnp/
+/app/frontend/.pnp.cjs
+
+# build/cache
+/app/frontend/dist/
+/app/frontend/build/
+/app/frontend/.cache/
+/app/frontend/.parcel-cache/
+/app/frontend/.turbo/
+/app/frontend/.vite/
+/app/frontend/coverage/
+
+# local envs
+/app/frontend/.env
+/app/frontend/.env.*
+!/app/frontend/.env.example
+
+###############################################################################
+# Backend (Python/Django/Flask/FastAPI)
+###############################################################################
+# bytecode & caches
+/app/backend/__pycache__/
+/app/backend/**/*.py[cod]
+/app/backend/.pytest_cache/
+/app/backend/.mypy_cache/
+/app/backend/.ruff_cache/
+/app/backend/.nox/
+/app/backend/.tox/
+
+# coverage
+/app/backend/.coverage
+/app/backend/.coverage.*
+/app/backend/htmlcov/
+
+# virtual environments
+/app/backend/.venv/
+/app/backend/venv/
+/app/backend/env/
+
+# logs explicitly for backend
+/app/backend/logs/
+/app/backend/**/*.log
+
+# env files
+/app/backend/.env
+/app/backend/.env.*
+!/app/backend/.env.example
+
+
+#seviceNow files
+/app/backend/data/servicenow/
+
+# DB files
+/app/backend/**/*.sqlite*
+/app/backend/**/*.db
+
+###############################################################################
+# Optional framework-specific (uncomment if needed)
+###############################################################################
+# Django
+#/app/backend/db.sqlite3
+#/app/backend/staticfiles/
+#/app/backend/media/

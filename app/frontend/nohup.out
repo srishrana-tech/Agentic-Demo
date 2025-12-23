@@ -1,0 +1,187 @@
+
+> vite_react_shadcn_ts@0.0.0 dev
+> vite
+
+sh: line 1: vite: command not found
+
+> vite_react_shadcn_ts@0.0.0 dev
+> vite
+
+file:///home/ec2-user/NetworkBuddy/app/frontend/node_modules/vite/dist/node/chunks/dep-D_zLpgQd.js:35012
+const inlineImportRE = /(?<!(?<!\.\.)\.)\bimport\s*\(("(?:[^"]|(?<=\\)")*"|'(?:[^']|(?<=\\)')*')\)/dg;
+                       ^
+
+SyntaxError: Invalid regular expression flags
+    at Loader.moduleStrategy (node:internal/modules/esm/translators:143:18)
+npm ERR! code 1
+npm ERR! path /home/ec2-user/NetworkBuddy/app/frontend
+npm ERR! command failed
+npm ERR! command sh -c vite
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     /home/ec2-user/.npm/_logs/2025-10-08T06_27_53_923Z-debug.log
+
+> vite_react_shadcn_ts@0.0.0 dev
+> vite
+
+file:///home/ec2-user/NetworkBuddy/app/frontend/node_modules/vite/dist/node/chunks/dep-D_zLpgQd.js:35012
+const inlineImportRE = /(?<!(?<!\.\.)\.)\bimport\s*\(("(?:[^"]|(?<=\\)")*"|'(?:[^']|(?<=\\)')*')\)/dg;
+                       ^
+
+SyntaxError: Invalid regular expression flags
+    at Loader.moduleStrategy (node:internal/modules/esm/translators:143:18)
+npm ERR! code 1
+npm ERR! path /home/ec2-user/NetworkBuddy/app/frontend
+npm ERR! command failed
+npm ERR! command sh -c vite
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     /home/ec2-user/.npm/_logs/2025-10-08T06_28_47_184Z-debug.log
+
+> vite_react_shadcn_ts@0.0.0 dev
+> vite
+
+file:///home/ec2-user/NetworkBuddy/app/frontend/node_modules/vite/dist/node/chunks/dep-D_zLpgQd.js:35012
+const inlineImportRE = /(?<!(?<!\.\.)\.)\bimport\s*\(("(?:[^"]|(?<=\\)")*"|'(?:[^']|(?<=\\)')*')\)/dg;
+                       ^
+
+SyntaxError: Invalid regular expression flags
+    at Loader.moduleStrategy (node:internal/modules/esm/translators:143:18)
+npm ERR! code 1
+npm ERR! path /home/ec2-user/NetworkBuddy/app/frontend
+npm ERR! command failed
+npm ERR! command sh -c vite
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     /home/ec2-user/.npm/_logs/2025-10-08T06_29_21_334Z-debug.log
+
+> vite_react_shadcn_ts@0.0.0 dev
+> vite
+
+file:///home/ec2-user/NetworkBuddy/app/frontend/node_modules/vite/dist/node/chunks/dep-D_zLpgQd.js:35012
+const inlineImportRE = /(?<!(?<!\.\.)\.)\bimport\s*\(("(?:[^"]|(?<=\\)")*"|'(?:[^']|(?<=\\)')*')\)/dg;
+                       ^
+
+SyntaxError: Invalid regular expression flags
+    at Loader.moduleStrategy (node:internal/modules/esm/translators:143:18)
+npm ERR! code 1
+npm ERR! path /home/ec2-user/NetworkBuddy/app/frontend
+npm ERR! command failed
+npm ERR! command sh -c vite
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     /home/ec2-user/.npm/_logs/2025-10-08T06_29_42_232Z-debug.log
+
+> vite_react_shadcn_ts@0.0.0 dev
+> vite
+
+file:///home/ec2-user/NetworkBuddy/app/frontend/node_modules/vite/dist/node/chunks/dep-D_zLpgQd.js:35012
+const inlineImportRE = /(?<!(?<!\.\.)\.)\bimport\s*\(("(?:[^"]|(?<=\\)")*"|'(?:[^']|(?<=\\)')*')\)/dg;
+                       ^
+
+SyntaxError: Invalid regular expression flags
+    at Loader.moduleStrategy (node:internal/modules/esm/translators:143:18)
+npm ERR! code 1
+npm ERR! path /home/ec2-user/NetworkBuddy/app/frontend
+npm ERR! command failed
+npm ERR! command sh -c vite
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     /home/ec2-user/.npm/_logs/2025-10-08T06_30_00_895Z-debug.log
+
+> vite_react_shadcn_ts@0.0.0 dev
+> vite
+
+
+  VITE v5.4.20  ready in 328 ms
+
+  ➜  Local:   http://localhost:9080/
+  ➜  Network: http://172.31.41.116:9080/
+
+> vite_react_shadcn_ts@0.0.0 dev
+> vite
+
+
+  VITE v5.4.20  ready in 320 ms
+
+  ➜  Local:   http://localhost:9080/
+  ➜  Network: http://172.31.41.116:9080/
+9:16:05 AM [vite] hmr update /src/components/AppHeader.tsx, /src/index.css
+
+> vite_react_shadcn_ts@0.0.0 dev
+> vite
+
+Port 9080 is in use, trying another one...
+
+  VITE v5.4.20  ready in 352 ms
+
+  ➜  Local:   http://localhost:9081/
+  ➜  Network: http://172.31.41.116:9081/
+12:11:19 PM [vite] vite.config.ts changed, restarting server...
+12:11:19 PM [vite] server restarted.
+
+  ➜  Local:   http://localhost:9090/
+  ➜  Network: http://172.31.41.116:9090/
+
+> vite_react_shadcn_ts@0.0.0 dev
+> vite
+
+Port 9090 is in use, trying another one...
+
+  VITE v5.4.20  ready in 389 ms
+
+  ➜  Local:   http://localhost:9091/
+  ➜  Network: http://172.31.41.116:9091/
+
+> vite_react_shadcn_ts@0.0.0 dev
+> vite
+
+
+  VITE v5.4.20  ready in 733 ms
+
+  ➜  Local:   http://localhost:9090/
+  ➜  Network: http://172.31.41.116:9090/
+
+> vite_react_shadcn_ts@0.0.0 dev
+> vite
+
+file:///home/ec2-user/AgenticOSS/app/frontend/node_modules/vite/dist/node/chunks/dep-D_zLpgQd.js:35012
+const inlineImportRE = /(?<!(?<!\.\.)\.)\bimport\s*\(("(?:[^"]|(?<=\\)")*"|'(?:[^']|(?<=\\)')*')\)/dg;
+                       ^
+
+SyntaxError: Invalid regular expression flags
+    at Loader.moduleStrategy (node:internal/modules/esm/translators:143:18)
+npm ERR! code 1
+npm ERR! path /home/ec2-user/AgenticOSS/app/frontend
+npm ERR! command failed
+npm ERR! command sh -c vite
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     /home/ec2-user/.npm/_logs/2025-10-17T09_40_32_503Z-debug.log
+
+> vite_react_shadcn_ts@0.0.0 dev
+> vite
+
+
+  VITE v5.4.20  ready in 338 ms
+
+  ➜  Local:   http://localhost:9090/
+  ➜  Network: http://172.31.41.116:9090/
+
+> vite_react_shadcn_ts@0.0.0 dev
+> vite
+
+
+  VITE v5.4.20  ready in 632 ms
+
+  ➜  Local:   http://localhost:9090/
+  ➜  Network: http://172.31.41.116:9090/
+
+> vite_react_shadcn_ts@0.0.0 dev
+> vite
+
+
+  VITE v5.4.20  ready in 663 ms
+
+  ➜  Local:   http://localhost:9090/
+  ➜  Network: http://172.31.41.116:9090/
